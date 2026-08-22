@@ -154,6 +154,25 @@ function scoreNominatimResult(result, workplace, town) {
   return score;
 }
 
+function photonResultMatches(result, workplace, town) {
+  const properties = result.properties || {};
+  const searchableText = normalizeText([
+    properties.name,
+    properties.city,
+    properties.district,
+    properties.state,
+    properties.country
+  ].join(' '));
+  return normalizedIncludes(searchableText, town)
+    && (!workplace || normalizedIncludes(searchableText, workplace));
+}
+
+function nominatimResultMatches(result, workplace, town) {
+  const searchableText = normalizeText(result.display_name);
+  return normalizedIncludes(searchableText, town)
+    && (!workplace || normalizedIncludes(searchableText, workplace));
+}
+
 // Helper function to fetch coordinates
 async function getCoordinates(workplace, town, useTownOnly = false) {
   const cleanWorkplace = String(workplace || '').trim();
@@ -179,7 +198,12 @@ async function getCoordinates(workplace, town, useTownOnly = false) {
       console.error(`Photon geocoding error for ${searchQuery}:`, error.message);
     }
     const photonResult = choosePhotonResult(photonResults, cleanWorkplace, cleanTown);
-    if (photonResult) {
+    const hasExpectedLocation = photonResult
+      && photonResultMatches(photonResult, useTownOnly ? '' : cleanWorkplace, cleanTown);
+    if (!hasExpectedLocation && !useTownOnly) {
+      return getCoordinates(cleanWorkplace, cleanTown, true);
+    }
+    if (photonResult && hasExpectedLocation) {
       const location = {
         latitude: Number(photonResult.geometry.coordinates[1]),
         longitude: Number(photonResult.geometry.coordinates[0]),
@@ -204,7 +228,12 @@ async function getCoordinates(workplace, town, useTownOnly = false) {
     }
 
     const selectedResult = chooseNominatimResult(results || [], cleanWorkplace, cleanTown);
-    if (selectedResult) {
+    const hasExpectedNominatimLocation = selectedResult
+      && nominatimResultMatches(selectedResult, useTownOnly ? '' : cleanWorkplace, cleanTown);
+    if (!hasExpectedNominatimLocation && !useTownOnly) {
+      return getCoordinates(cleanWorkplace, cleanTown, true);
+    }
+    if (selectedResult && hasExpectedNominatimLocation) {
       const location = {
         latitude: Number(selectedResult.lat),
         longitude: Number(selectedResult.lon),
