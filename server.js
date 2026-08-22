@@ -15,6 +15,7 @@ const GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vR
 
 // Cache object to avoid re-geocoding the same address repeatedly
 const geocodeCache = new Map();
+const geocodeInFlight = new Map();
 
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 const PHOTON_URL = 'https://photon.komoot.io/api/';
@@ -45,7 +46,8 @@ async function requestNominatim(query) {
       try {
         const response = await axios.get(NOMINATIM_URL, {
           params: { q: query, format: 'jsonv2', limit: 5, countrycodes: 'co' },
-          headers: NOMINATIM_HEADERS
+          headers: NOMINATIM_HEADERS,
+          timeout: GEOCODER_REQUEST_TIMEOUT_MS
         });
         lastGeocodeAt = Date.now();
         return response.data;
@@ -174,7 +176,7 @@ function nominatimResultMatches(result, workplace, town) {
 }
 
 // Helper function to fetch coordinates
-async function getCoordinates(workplace, town, useTownOnly = false) {
+async function resolveCoordinates(workplace, town, useTownOnly = false) {
   const cleanWorkplace = String(workplace || '').trim();
   const cleanTown = String(town || '').trim();
 
@@ -250,6 +252,21 @@ async function getCoordinates(workplace, town, useTownOnly = false) {
   }
 
   return { latitude: null, longitude: null, matched_address: null };
+}
+
+function getCoordinates(workplace, town, useTownOnly = false) {
+  const cleanWorkplace = String(workplace || '').trim();
+  const cleanTown = String(town || '').trim();
+  const cacheKey = `${useTownOnly ? 'town' : 'workplace'}:${cleanWorkplace}:${cleanTown}`;
+
+  if (geocodeInFlight.has(cacheKey)) {
+    return geocodeInFlight.get(cacheKey);
+  }
+
+  const coordinatePromise = resolveCoordinates(cleanWorkplace, cleanTown, useTownOnly)
+    .finally(() => geocodeInFlight.delete(cacheKey));
+  geocodeInFlight.set(cacheKey, coordinatePromise);
+  return coordinatePromise;
 }
 
 // Map raw headers to clean keys
@@ -333,15 +350,14 @@ app.get('/api/teachers', async (req, res) => {
           });
         }
 
-        // Search each workplace first so full-map results use the most precise location.
-        const enrichedData = [];
-        for (const item of filteredData) {
+        // Start lookups together; the geocoder queues still enforce provider rate limits.
+        const enrichedData = await Promise.all(filteredData.map(async (item) => {
           const coords = await getCoordinates(item.workplace, item.town);
-          enrichedData.push({
+          return {
             ...item,
             location: coords
-          });
-        }
+          };
+        }));
 
         res.json({
           success: true,
