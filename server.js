@@ -22,7 +22,7 @@ const NOMINATIM_HEADERS = {
   'User-Agent': 'InteractiveMapENSSTC/1.0 (https://github.com/dogor97/Interactive-map-ENSSTC)'
 };
 const GEOCODER_REQUEST_TIMEOUT_MS = 8000;
-const PHOTON_MIN_INTERVAL_MS = 200;
+const PHOTON_MIN_INTERVAL_MS = 1000;
 const NOMINATIM_MIN_INTERVAL_MS = 1100;
 const INVALID_LOCATION_VALUES = new Set(['no aplica', 'ninguno', 'sin empleo', 'rural']);
 let geocodeQueue = Promise.resolve();
@@ -65,17 +65,29 @@ async function requestNominatim(query) {
 
 async function requestPhoton(query) {
   return photonQueue = photonQueue.then(async () => {
-    const elapsed = Date.now() - lastPhotonAt;
-    if (elapsed < PHOTON_MIN_INTERVAL_MS) {
-      await wait(PHOTON_MIN_INTERVAL_MS - elapsed);
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      const elapsed = Date.now() - lastPhotonAt;
+      if (elapsed < PHOTON_MIN_INTERVAL_MS) {
+        await wait(PHOTON_MIN_INTERVAL_MS - elapsed);
+      }
+
+      try {
+        const response = await axios.get(PHOTON_URL, {
+          params: { q: query, limit: 5 },
+          headers: NOMINATIM_HEADERS,
+          timeout: GEOCODER_REQUEST_TIMEOUT_MS
+        });
+        lastPhotonAt = Date.now();
+        return response.data.features || [];
+      } catch (error) {
+        lastPhotonAt = Date.now();
+        if (error.response?.status !== 429 || attempt === 2) {
+          throw error;
+        }
+        const retryAfter = Number(error.response.headers?.['retry-after']);
+        await wait(Number.isFinite(retryAfter) ? retryAfter * 1000 : 3000 * (attempt + 1));
+      }
     }
-    const response = await axios.get(PHOTON_URL, {
-      params: { q: query, limit: 5 },
-      headers: NOMINATIM_HEADERS,
-      timeout: GEOCODER_REQUEST_TIMEOUT_MS
-    });
-    lastPhotonAt = Date.now();
-    return response.data.features || [];
   }).catch(error => {
     photonQueue = Promise.resolve();
     throw error;
@@ -160,7 +172,12 @@ async function getCoordinates(workplace, town, useTownOnly = false) {
   }
 
   try {
-    const photonResults = await requestPhoton(searchQuery);
+    let photonResults = [];
+    try {
+      photonResults = await requestPhoton(searchQuery);
+    } catch (error) {
+      console.error(`Photon geocoding error for ${searchQuery}:`, error.message);
+    }
     const photonResult = choosePhotonResult(photonResults, cleanWorkplace, cleanTown);
     if (photonResult) {
       const location = {
