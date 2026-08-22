@@ -1,0 +1,27 @@
+{
+  "name": "interactive-map-ensstc",
+  "version": "1.0.0",
+  "description": "This map would allow the Escuela Normal Superior \"Sady Tobón Calle\" comunity and graduates to map out and have a broad view of where all the teachers, businesspeople, entrepreneur, managers, doctors, independent workers and all the other carrers alumni from our school pursued. This map is made thanks to leaflet and the information provided by all our school members",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dogor97/Interactive-map-ENSSTC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dogor97/Interactive-map-ENSSTC/issues"
+  },
+  "homepage": "https://github.com/dogor97/Interactive-map-ENSSTC#readme",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "csv-parser": "^3.2.1",
+    "express": "^5.2.1"
+  }
+}

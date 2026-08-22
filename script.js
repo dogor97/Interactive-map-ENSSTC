@@ -1,128 +1,76 @@
 document.addEventListener('DOMContentLoaded', function () {
-  /*******************
-   * Map & base layer
-   *******************/
-  const map = L.map('map').setView([42.3601, -71.0589], 12);
+  const map = L.map('map').setView([4.570868, -74.297333], 6);
 
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '© OpenStreetMap contributors'
   }).addTo(map);
 
-  /*************************
-   * MBTA live train markers
-   *************************/
-  let trainMarkers = {};
+  const teacherMarkers = L.markerClusterGroup({
+    showCoverageOnHover: false,
+    spiderfyOnMaxZoom: true,
+    disableClusteringAtZoom: 16,
+    maxClusterRadius: 45
+  }).addTo(map);
+  const apiUrl = window.location.port === '3000'
+    ? '/api/teachers?all=true'
+    : 'http://localhost:3000/api/teachers?all=true';
 
-  // MBTA official colors (with Green branches separated)
-  const lineColors = {
-    Red: '#DA291C',
-    Orange: '#ED8B00',
-    Blue: '#003DA5',
-    'Green-B': '#00843D',
-    'Green-C': '#00843D',
-    'Green-D': '#00843D',
-    'Green-E': '#00843D'
+  const status = L.control({ position: 'topright' });
+  status.onAdd = function () {
+    const element = L.DomUtil.create('div', 'map-status');
+    element.textContent = 'Loading teacher locations...';
+    return element;
   };
+  status.addTo(map);
 
-  // Format route IDs into labels (Green-B → Green B)
-  const routeLabel = (id) => (id ? id.replace('-', ' ') : 'Unknown');
-
-  // Custom train icon (colored circle)
-  function createTrainIcon(color) {
-    return L.divIcon({
-      className: 'train-icon',
-      html: `<div style="
-        background-color:${color};
-        width:12px;height:12px;border-radius:50%;
-        border:2px solid white;box-shadow:0 2px 4px rgba(0,0,0,.4);
-      "></div>`,
-      iconSize: [16, 16],
-      iconAnchor: [8, 8]
-    });
+  function escapeHtml(value) {
+    return String(value || '').replace(/[&<>'"]/g, character => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      "'": '&#39;',
+      '"': '&quot;'
+    }[character]));
   }
 
-  // Fetch and update MBTA train positions
-  async function updateTrainPositions() {
+  async function loadTeacherMarkers() {
     try {
-      const url = 'https://api-v3.mbta.com/vehicles?filter[route_type]=0,1&include=route,stop';
-      const resp = await fetch(url);
-      const json = await resp.json();
-
-      // Build stop lookup
-      const stopNameById = {};
-      if (Array.isArray(json.included)) {
-        json.included.forEach(item => {
-          if (item.type === 'stop') {
-            stopNameById[item.id] = item.attributes?.name || '';
-          }
-        });
+      const response = await fetch(apiUrl);
+      if (!response.ok) {
+        throw new Error(`Teacher API returned ${response.status}`);
       }
+      const json = await response.json();
 
-      // Remove old markers
-      Object.values(trainMarkers).forEach(m => m.remove());
-      trainMarkers = {};
+      teacherMarkers.clearLayers();
+      const bounds = [];
 
-      // Add train markers
-      (json.data || []).forEach(v => {
-        const lat = v?.attributes?.latitude;
-        const lon = v?.attributes?.longitude;
-        if (lat == null || lon == null) return;
+      (json.data || []).forEach(teacher => {
+        const latitude = Number(teacher.location?.latitude);
+        const longitude = Number(teacher.location?.longitude);
+        if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return;
 
-        const routeId = v?.relationships?.route?.data?.id || 'Unknown';
-        const color = lineColors[routeId] || '#666';
-        const dir = v?.attributes?.direction_id === 0 ? 'Outbound' : 'Inbound';
-        const status = v?.attributes?.current_status || 'In Transit';
+        const marker = L.marker([latitude, longitude]).bindPopup(`
+          <strong>${escapeHtml(teacher.name)}</strong><br>
+          <strong>Workplace:</strong> ${escapeHtml(teacher.workplace)}<br>
+          <strong>Town:</strong> ${escapeHtml(teacher.town)}<br>
+          <strong>Role:</strong> ${escapeHtml(teacher.role)}<br>
+          <small>${escapeHtml(teacher.location.matched_address)}</small>
+        `);
 
-        const speedMps = v?.attributes?.speed;
-        const speedMph = (typeof speedMps === 'number') ? Math.round(speedMps * 2.237) : '—';
-
-        const stopId = v?.relationships?.stop?.data?.id || null;
-        const stopName = stopId && stopNameById[stopId] ? stopNameById[stopId] : '';
-
-        const atText = (status === 'STOPPED_AT' && stopName) ? ` at <em>${stopName}</em>` : '';
-
-        const popupHtml = `
-          <strong>Line:</strong> ${routeLabel(routeId)}<br>
-          <strong>Direction:</strong> ${dir}<br>
-          <strong>Status:</strong> ${status}${atText}<br>
-          <strong>Speed:</strong> ${speedMph} mph
-        `;
-
-        const marker = L.marker([lat, lon], { icon: createTrainIcon(color) })
-          .bindPopup(popupHtml)
-          .addTo(map);
-
-        trainMarkers[v.id] = marker;
+        teacherMarkers.addLayer(marker);
+        bounds.push([latitude, longitude]);
       });
 
-      console.log('Trains updated:', Object.keys(trainMarkers).length);
-    } catch (e) {
-      console.error('Error fetching MBTA vehicles:', e);
+      if (bounds.length > 0) {
+        map.fitBounds(bounds, { padding: [30, 30] });
+      }
+      status.getContainer().textContent = `${bounds.length} teacher locations mapped`;
+      console.log(`Teachers mapped: ${bounds.length}/${json.data?.length || 0}`);
+    } catch (error) {
+      status.getContainer().textContent = 'Could not load teacher locations';
+      console.error('Error fetching teacher locations:', error);
     }
   }
 
-  // Initial load + refresh every 10s
-  updateTrainPositions();
-  setInterval(updateTrainPositions, 10000);
-
-  /*********
-   * Legend
-   *********/
-  const legend = L.control({ position: 'bottomright' });
-  legend.onAdd = function () {
-    const div = L.DomUtil.create('div', 'legend');
-    div.innerHTML = '<h4>MBTA Lines</h4>';
-    Object.entries(lineColors).forEach(([id, color]) => {
-      div.innerHTML += `
-        <div style="margin:5px 0;">
-          <span style="
-            display:inline-block;width:12px;height:12px;margin-right:6px;
-            background:${color};border-radius:50%;border:1px solid #fff;
-            box-shadow:0 1px 2px rgba(0,0,0,.2);
-          "></span>${routeLabel(id)}
-        </div>`;
-    });
-    return div;
-  };
-  legend.addTo(map);
+  loadTeacherMarkers();
 });
