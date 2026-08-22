@@ -1,13 +1,19 @@
-/* Give the map a visible height - no height = invisible map! */
-#map {
-    height: 600px;
-    width: 80%;
+html,
+body {
+    min-height: 100%;
 }
 
 body {
     margin: 0;
     padding: 0;
+    background: #eef3f5;
     font-family: Arial, sans-serif;
+}
+
+#map {
+    width: 100%;
+    height: min(82vh, 760px);
+    min-height: 420px;
 }
 
 .map-status {
@@ -16,4 +22,25 @@ body {
     border: 1px solid #bbb;
     border-radius: 4px;
     box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+@media (max-width: 600px) {
+    #map {
+        height: 78svh;
+        min-height: 360px;
+    }
+
+    .map-status {
+        max-width: calc(100vw - 80px);
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+
+    .leaflet-control-zoom a {
+        width: 38px;
+        height: 38px;
+        line-height: 38px;
+    }
 }

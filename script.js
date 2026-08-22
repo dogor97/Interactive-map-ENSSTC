@@ -11,9 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
     disableClusteringAtZoom: 16,
     maxClusterRadius: 45
   }).addTo(map);
-  const apiUrl = window.location.port === '3000'
-    ? '/api/teachers?all=true'
-    : 'http://localhost:3000/api/teachers?all=true';
+  const apiUrl = '/api/teachers?all=true';
 
   const status = L.control({ position: 'topright' });
   status.onAdd = function () {
