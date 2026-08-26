@@ -1,6 +1,8 @@
 const express = require('express');
 const axios = require('axios');
 const csv = require('csv-parser');
+const fs = require('fs');
+const path = require('path');
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
@@ -16,6 +18,7 @@ const GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vR
 // Cache object to avoid re-geocoding the same address repeatedly
 const geocodeCache = new Map();
 const geocodeInFlight = new Map();
+const VERIFIED_LOCATIONS_PATH = path.join(__dirname, 'verified-locations.json');
 
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 const PHOTON_URL = 'https://photon.komoot.io/api/';
@@ -107,6 +110,36 @@ function normalizeText(value) {
     .trim();
 }
 
+function loadVerifiedLocations() {
+  try {
+    const fileContents = fs.readFileSync(VERIFIED_LOCATIONS_PATH, 'utf8');
+    const locations = JSON.parse(fileContents);
+    return locations && typeof locations === 'object' ? locations : {};
+  } catch (error) {
+    console.error(`Could not load ${path.basename(VERIFIED_LOCATIONS_PATH)}:`, error.message);
+    return {};
+  }
+}
+
+const verifiedLocations = loadVerifiedLocations();
+
+function getVerifiedLocation(workplace, town) {
+  const cacheKey = `${normalizeText(workplace)}|${normalizeText(town)}`;
+  const location = verifiedLocations[cacheKey];
+
+  if (!location?.verified) return null;
+
+  const latitude = Number(location.latitude);
+  const longitude = Number(location.longitude);
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return null;
+
+  return {
+    latitude,
+    longitude,
+    matched_address: location.matched_address || null
+  };
+}
+
 function normalizedIncludes(haystack, needle) {
   const normalizedHaystack = normalizeText(haystack);
   const normalizedNeedle = normalizeText(needle);
@@ -182,6 +215,11 @@ async function resolveCoordinates(workplace, town, useTownOnly = false) {
 
   if (!cleanTown || INVALID_LOCATION_VALUES.has(cleanTown.toLowerCase())) {
     return { latitude: null, longitude: null, matched_address: null };
+  }
+
+  if (!useTownOnly) {
+    const verifiedLocation = getVerifiedLocation(cleanWorkplace, cleanTown);
+    if (verifiedLocation) return verifiedLocation;
   }
 
   // Combine workplace and town for better accuracy, with the town as fallback.
