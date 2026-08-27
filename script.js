@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const status = L.control({ position: 'topright' });
   status.onAdd = function () {
     const element = L.DomUtil.create('div', 'map-status');
-    element.textContent = 'Loading teacher locations...';
+    element.textContent = 'Loading Normalistas locations...';
     return element;
   };
   status.addTo(map);
@@ -62,11 +62,11 @@ document.addEventListener('DOMContentLoaded', function () {
       if (bounds.length > 0) {
         map.fitBounds(bounds, { padding: [30, 30] });
       }
-      status.getContainer().textContent = `${bounds.length} teacher locations mapped`;
-      console.log(`Teachers mapped: ${bounds.length}/${json.data?.length || 0}`);
+      status.getContainer().textContent = `${bounds.length} Normalistas locations mapped`;
+      console.log(`Normalistas mapped: ${bounds.length}/${json.data?.length || 0}`);
     } catch (error) {
-      status.getContainer().textContent = 'Could not load teacher locations';
-      console.error('Error fetching teacher locations:', error);
+      status.getContainer().textContent = 'Could not load Normalistas locations';
+      console.error('Error fetching Normalistas locations:', error);
     }
   }
 
