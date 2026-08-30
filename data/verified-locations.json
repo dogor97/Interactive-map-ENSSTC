@@ -1,0 +1,14 @@
+{
+  "colegio portugal|lebrija": {
+    "verified": true,
+    "latitude": 7.1585478,
+    "longitude": -73.2810706,
+    "matched_address": "Colegio Portugal, Lebrija, Colombia"
+  },
+  "escuela normal superior sady tobon calle|cerrito": {
+    "verified": true,
+    "latitude": 6.8343946,
+    "longitude": -72.6973319,
+    "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito, Colombia"
+  }
+}

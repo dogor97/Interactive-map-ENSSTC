@@ -18,7 +18,9 @@ const GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vR
 // Cache object to avoid re-geocoding the same address repeatedly
 const geocodeCache = new Map();
 const geocodeInFlight = new Map();
-const VERIFIED_LOCATIONS_PATH = path.join(__dirname, 'verified-locations.json');
+const DATA_DIR = path.join(__dirname, 'data');
+const VERIFIED_LOCATIONS_PATH = path.join(DATA_DIR, 'verified-locations.json');
+const GEOCODE_CACHE_PATH = path.join(DATA_DIR, 'geocode-cache.json');
 
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 const PHOTON_URL = 'https://photon.komoot.io/api/';
@@ -121,7 +123,35 @@ function loadVerifiedLocations() {
   }
 }
 
+function loadGeocodeCache() {
+  try {
+    const fileContents = fs.readFileSync(GEOCODE_CACHE_PATH, 'utf8');
+    const cache = JSON.parse(fileContents);
+    return cache && typeof cache === 'object' ? cache : {};
+  } catch (error) {
+    // It's okay if the file doesn't exist on first run
+    if (error.code !== 'ENOENT') {
+      console.warn(`Could not load ${path.basename(GEOCODE_CACHE_PATH)}:`, error.message);
+    }
+    return {};
+  }
+}
+
+function saveGeocodeCache() {
+  try {
+    const cacheData = Object.fromEntries(geocodeCache);
+    fs.writeFileSync(GEOCODE_CACHE_PATH, JSON.stringify(cacheData, null, 2));
+  } catch (error) {
+    console.error(`Could not save ${path.basename(GEOCODE_CACHE_PATH)}:`, error.message);
+  }
+}
+
 const verifiedLocations = loadVerifiedLocations();
+const cachedGeodata = loadGeocodeCache();
+for (const [key, value] of Object.entries(cachedGeodata)) {
+  geocodeCache.set(key, value);
+}
+console.log(`Loaded ${geocodeCache.size} cached geocode entries from disk`);
 
 function getVerifiedLocation(workplace, town) {
   const cacheKey = `${normalizeText(workplace)}|${normalizeText(town)}`;
@@ -254,6 +284,7 @@ async function resolveCoordinates(workplace, town, useTownOnly = false) {
         ].filter(Boolean).join(', ')
       };
       geocodeCache.set(searchQuery, location);
+      saveGeocodeCache();
       return location;
     }
 
@@ -282,6 +313,7 @@ async function resolveCoordinates(workplace, town, useTownOnly = false) {
 
       if (Number.isFinite(location.latitude) && Number.isFinite(location.longitude)) {
         geocodeCache.set(searchQuery, location);
+        saveGeocodeCache();
         return location;
       }
     }
@@ -413,6 +445,19 @@ app.get('/api/teachers', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
+const server = app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}/api/teachers`);
+});
+
+// Save geocode cache on shutdown
+process.on('SIGTERM', () => {
+  console.log('SIGTERM received, saving geocode cache...');
+  saveGeocodeCache();
+  server.close(() => process.exit(0));
+});
+
+process.on('SIGINT', () => {
+  console.log('SIGINT received, saving geocode cache...');
+  saveGeocodeCache();
+  server.close(() => process.exit(0));
 });
