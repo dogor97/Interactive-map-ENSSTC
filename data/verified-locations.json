@@ -1,14 +1,290 @@
 {
-  "colegio portugal|lebrija": {
+  "cerrito santander": {
+    "verified": true,
+    "latitude": 6.8435992,
+    "longitude": -72.6939627,
+    "matched_address": "Cerrito Santander, Colombia"
+  },
+  "concepcion santander": {
+    "verified": true,
+    "latitude": 6.7682934,
+    "longitude": -72.694484,
+    "matched_address": "Concepción Santander, Colombia"
+  },
+  "sabana de torres santander": {
+    "verified": true,
+    "latitude": 7.3939416,
+    "longitude": -73.4998859,
+    "matched_address": "Sabana de Torres, Santander, Colombia"
+  },
+  "enciso santander": {
+    "verified": true,
+    "latitude": 6.6498446,
+    "longitude": -72.6817355,
+    "matched_address": "Enciso Santander, Colombia"
+  },
+  "landazuri santander ": {
+    "verified": true,
+    "latitude": 6.2205334,
+    "longitude": -73.8113754,
+    "matched_address": "Landázuri Santander, Colombia"
+  },
+  "san andres santander": {
+    "verified": true,
+    "latitude": 6.8100668,
+    "longitude": -72.8506351,
+    "matched_address": "San Andrés Santander, Colombia"
+  },
+  "colegio portugal|lebrija santander": {
     "verified": true,
     "latitude": 7.1585478,
     "longitude": -73.2810706,
-    "matched_address": "Colegio Portugal, Lebrija, Colombia"
+    "matched_address": "Colegio Portugal, Lebrija Santander, Colombia"
   },
-  "escuela normal superior sady tobon calle|cerrito": {
+  "escuela normal superior sady tobon calle|cerrito santander": {
     "verified": true,
     "latitude": 6.8343946,
     "longitude": -72.6973319,
-    "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito, Colombia"
+    "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+  },
+  "alcaldia municipal|covarachia boyaca": {
+    "verified": true,
+    "latitude": 6.5003,
+    "longitude": -72.7389,
+    "matched_address": "Alcaldia Municipal, Covarachia Boyacá, Colombia"
+  },
+  "aphb malaga nueva|carcasi santander": {
+    "verified": true,
+    "latitude": 6.6273516,
+    "longitude": -72.6260967,
+    "matched_address": "APHB Málaga Nueva, Carcasí Santander, Colombia"
+  },
+  "carvalac|cerrito santander": {
+    "verified": true,
+    "latitude": 6.8435992,
+    "longitude": -72.6939627,
+    "matched_address": "CARVALAC, Cerrito Santander, Colombia"
+  },
+  "centro vida rayos de esperanza|cerrito santander": {
+    "verified": true,
+    "latitude": 6.8435992,
+    "longitude": -72.6939627,
+    "matched_address": "Centro Vida Rayos de Esperanza, Cerrito Santander, Colombia"
+  },
+  "centros medicos colsanitas|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.11553,
+    "longitude": -73.11566,
+    "matched_address": "Centro Medico Colsanitas, Bucaramanga Santander, Colombia"
+  },
+  "colegio el delfin del saber|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.101839,
+    "longitude": -73.129311,
+    "matched_address": "Colegio El Delfín del Saber, Bucaramanga Santander, Colombia"
+  },
+  "colegio integrado madre de la esperanza|sabana de torres santander": {
+    "verified": true,
+    "latitude": 7.391707,
+    "longitude": -73.491104,
+    "matched_address": "Colegio integrado San Antonio, California Santander, Colombia"
+  },
+  "colegio integrado san antonio|california santander": {
+    "verified": true,
+    "latitude": 7.347539,
+    "longitude": -72.946944,
+    "matched_address": "Colegio Integrado San Antonio, California Santander, Colombia"
+  },
+  "colegio integrado sede e|puerto wilches santander": {
+    "verified": true,
+    "latitude": 7.348352,
+    "longitude": -73.896062,
+    "matched_address": "Colegio Oficial Integrado, Puerto Wilches Santander, Colombia"
+  },
+  "colegio juan pablo ll|rio negro santander": {
+    "verified": true,
+    "latitude": 7.609820,
+    "longitude": -73.575860,
+    "matched_address": "Colegio Juan Pablo II, Rionegro Santander, Colombia"
+  },
+  "colegio libertad|planadas tolima": {
+    "verified": true,
+    "latitude": 3.194959,
+    "longitude": -75.645312,
+    "matched_address": "Colegio Libertad, Planadas Tolima, Colombia"
+  },
+  "colegio llano de palmas|rio negro santander": {
+    "verified": true,
+    "latitude": 7.314746,
+    "longitude": -73.178331,
+    "matched_address": "Colegio Llano de Palmas, Rionegro Santander, Colombia"
+  },
+  "colegio monsenor evaristo blanco|san miguel santander": {
+    "verified": true,
+    "latitude": 6.575026,
+    "longitude": -72.643856,
+    "matched_address": "Colegio Monseñor Evaristo Blanco, San Miguel Santander, Colombia"
+  },
+  "colegio nuestra senora de la concepcion|concepcion santander": {
+    "verified": true,
+    "latitude": 6.771904,
+    "longitude": -72.694902,
+    "matched_address": "Colegio Nuestra Señora de la Concepción, Concepción Santander, Colombia"
+  },
+  "colegio pedagogico rodolfo llinas|santa rosa del sur bolivar": {
+    "verified": true,
+    "latitude": 7.962981,
+    "longitude": -74.050981,
+    "matched_address": "Colegio Pedagogico Rodolfo Llinas, Santa Rosa del Sur Bolívar, Colombia"
+  },
+  "escuela normal superior francisco de paula santander|malaga santander": {
+    "verified": true,
+    "latitude": 6.698442,
+    "longitude": -72.735299,
+    "matched_address": "Escuela Normal Superior Francisco de Paula Santander, Málaga Santander, Colombia"
+  },
+  "gobernacion de santander|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.115857,
+    "longitude": -73.129738,
+    "matched_address": "Gobernación de Santander, Bucaramanga Santander, Colombia"
+  },
+  "i e san pedro de la tigra|el playon santander": {
+    "verified": true,
+    "latitude": 7.474825,
+    "longitude": -73.257079,
+    "matched_address": "Institución Educativa San Pedro de la Tigra, El Playon Santander, Colombia"
+  },
+  "i e santo angel|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.149979,
+    "longitude": -73.130824,
+    "matched_address": "Institución Educativa Santo Angel, Bucaramanga Santander, Colombia"
+  },
+  "icbf|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.144508,
+    "longitude": -73.131151,
+    "matched_address": "ICBF Regional Santander, Bucaramanga Santander, Colombia"
+  },
+  "ied josue manrique sede jorge eliecer gaitan|paratebueno cundinamarca": {
+    "verified": true,
+    "latitude": 4.489511,
+    "longitude": -73.133232,
+    "matched_address": "Institución Educativa Departamental Josué Manrique Sede Jorge Eliécer Gaitán, Paratebueno Cundinamarca, Colombia"
+  },
+  "institucion educativa cirales sede l divino nino|el carmen de chucuri santander": {
+    "verified": true,
+    "latitude": 6.670924 ,
+    "longitude": -73.528646,
+    "matched_address": "Institución Educativa Cirales Sede L Divino Niño, El Carmen de Chucurí Santander, Colombia"
+  },
+  "institucion educativa jurado|cerrito santander": {
+    "verified": true,
+    "latitude": 6.898985,
+    "longitude": -72.703678,
+    "matched_address": "Institución Educativa Jurado, Cerrito Santander, Colombia"
+  },
+  "institucion educativa kera shikara|cubara boyaca": {
+    "verified": true,
+    "latitude": 7.001806,
+    "longitude": -72.108139,
+    "matched_address": "Institución Educativa Kera Shikara, Cubara Boyacá, Colombia"
+  },
+  "institucion educativa los molinos|capitanejo santander": {
+    "verified": true,
+    "latitude": 6.487888,
+    "longitude": -72.658725,
+    "matched_address": "Institución Educativa Los Molinos, Capitanejo Santander, Colombia"
+  },
+  "institucion educativa rio blanco|el penon santander": {
+    "verified": true,
+    "latitude": 6.099530,
+    "longitude": -73.900079,
+    "matched_address": "Institución Educativa Rio Blanco, El Peñón Santander, Colombia"
+  },
+  "institucion educativa san fernando|cimitarra santander": {
+    "verified": true,
+    "latitude": 6.238894,
+    "longitude": -74.265905,
+    "matched_address": "Institución Educativa San Fernando, Cimitarra Santander, Colombia"
+  },
+  "instituto tecnico agricola rafael ortiz gonzalez|santa barbara santander": {
+    "verified": true,
+    "latitude": 6.990932,
+    "longitude": -72.906391,
+    "matched_address": "Instituto Tecnico Agricola Rafael Ortiz González, Santa Barbara Santander, Colombia"
+  },
+  "instituto tecnico agropecuario felipe cordero|concepcion santander": {
+    "verified": true,
+    "latitude": 6.762824,
+    "longitude": -72.689325,
+    "matched_address": "Instituto Tecnico Agropecuario Felipe Cordero, Concepcion Santander, Colombia"
+  },
+  "instituto tecnico industrial monsenor carlos ardila garcia|socorro santander": {
+    "verified": true,
+    "latitude": 6.466540,
+    "longitude": -73.257079,
+    "matched_address": "Instituto Tecnico Industrial Monsenor Carlos Ardila Garcia, Socorro Santander, Colombia"
+  },
+  "liceo montessoriano|bucaramanga santander": {
+    "verified": true,
+    "latitude": 7.085476,
+    "longitude": -73.111234,
+    "matched_address": "Liceo Montessoriano, Bucaramanga Santander, Colombia"
+  },
+  "foz do iguacu parana brasil": {
+    "verified": true,
+    "latitude": -25.5304023,
+    "longitude": -54.5830692,
+    "matched_address": "Foz do Iguaçu, Paraná, Brasil"
+  },
+  "colegio departamental la esperanza|villavicencio meta": {
+    "verified": true,
+    "latitude": 4.131456,
+    "longitude": -73.634623,
+    "matched_address": "Colegio Departamental La Esperanza, Villavicencio Meta, Colombia"
+  },
+  "sec casanare|orocue casanare": {
+    "verified": true,
+    "latitude": 5.348566,
+    "longitude": -72.400953,
+    "matched_address": "Secretaria de Educación Casanare, Yopal Casanare, Colombia"
+  },
+  "secretaria de educacion guainia|inirida guainia": {
+    "verified": true,
+    "latitude": 3.866022,
+    "longitude": -67.925612,
+    "matched_address": "Secretaria de Educación Guainía, Inirida Guainía, Colombia"
+  },
+  "institucion educativa miradores de llana caliente sede 16|san vicente de chucuri santander": {
+    "verified": true,
+    "latitude": 6.910164,
+    "longitude": -73.527814,
+    "matched_address": "Institución Educativa Miradores de Llana Caliente Sede 16, San Vicente de Chucuri Santander, Colombia"
+  },
+  "secretaria distrital de barrancabermeja|barrancabermeja santander": {
+    "verified": true,
+    "latitude": 7.060684,
+    "longitude": -73.872314,
+    "matched_address": "Secretaria Distrital de Educación Barrancabermeja, Barrancabermeja Santander, Colombia"
+  },
+  "malaga|santander": {
+    "verified": true,
+    "latitude": 6.699661,
+    "longitude": -72.7324563,
+    "matched_address": "Málaga, Santander, Colombia"
+  },
+  "colegio jose antonio galan|barrancabermeja": {
+    "verified": true,
+    "latitude": 7.066476,
+    "longitude": -73.864380,
+    "matched_address": "Colegio José Antonio Galán, Barrancabermeja, Colombia"
+  },
+  "san juan de rioseco cundinamarca": {
+    "verified": true,
+    "latitude": 4.845464,
+    "longitude": -74.622442,
+    "matched_address": "San Juan de Rioseco, Cundinamarca, Colombia"
   }
-}
+} 

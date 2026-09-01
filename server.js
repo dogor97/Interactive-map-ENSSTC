@@ -154,20 +154,37 @@ for (const [key, value] of Object.entries(cachedGeodata)) {
 console.log(`Loaded ${geocodeCache.size} cached geocode entries from disk`);
 
 function getVerifiedLocation(workplace, town) {
-  const cacheKey = `${normalizeText(workplace)}|${normalizeText(town)}`;
-  const location = verifiedLocations[cacheKey];
+  const candidates = [];
 
-  if (!location?.verified) return null;
+  const cleanWorkplace = normalizeText(workplace);
+  const cleanTown = normalizeText(town);
 
-  const latitude = Number(location.latitude);
-  const longitude = Number(location.longitude);
-  if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return null;
+  if (cleanWorkplace && cleanTown) {
+    candidates.push(`${cleanWorkplace}|${cleanTown}`);
+  }
+  if (cleanTown) {
+    candidates.push(cleanTown);
+  }
+  if (cleanWorkplace && cleanTown) {
+    candidates.push(`${cleanWorkplace} ${cleanTown}`);
+  }
 
-  return {
-    latitude,
-    longitude,
-    matched_address: location.matched_address || null
-  };
+  for (const candidate of candidates) {
+    const location = verifiedLocations[candidate];
+    if (!location?.verified) continue;
+
+    const latitude = Number(location.latitude);
+    const longitude = Number(location.longitude);
+    if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) continue;
+
+    return {
+      latitude,
+      longitude,
+      matched_address: location.matched_address || null
+    };
+  }
+
+  return null;
 }
 
 function normalizedIncludes(haystack, needle) {
@@ -247,10 +264,8 @@ async function resolveCoordinates(workplace, town, useTownOnly = false) {
     return { latitude: null, longitude: null, matched_address: null };
   }
 
-  if (!useTownOnly) {
-    const verifiedLocation = getVerifiedLocation(cleanWorkplace, cleanTown);
-    if (verifiedLocation) return verifiedLocation;
-  }
+  const verifiedLocation = getVerifiedLocation(cleanWorkplace, cleanTown);
+  if (verifiedLocation) return verifiedLocation;
 
   // Combine workplace and town for better accuracy, with the town as fallback.
   const searchQuery = `${useTownOnly || !cleanWorkplace ? '' : `${cleanWorkplace}, `}${cleanTown}, Colombia`;
