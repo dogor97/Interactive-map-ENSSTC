@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/dogor97/Interactive-map-ENSSTC#readme",
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "axios": "^1.19.0",
     "csv-parser": "^3.2.1",
     "express": "^5.2.1"

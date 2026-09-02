@@ -1,6 +1,7 @@
 const express = require('express');
 const axios = require('axios');
 const csv = require('csv-parser');
+const { createClient } = require('@libsql/client');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
@@ -26,6 +27,8 @@ const VERIFIED_ENTRIES_PATH = path.join(DATA_DIR, 'verified-entries.json');
 const PENDING_ENTRIES_PATH = path.join(DATA_DIR, 'pending-entries.json');
 const GEOCODE_CACHE_PATH = path.join(DATA_DIR, 'geocode-cache.json');
 const adminSessions = new Set();
+const TURSO_DATABASE_URL = process.env.TURSO_DATABASE_URL;
+const TURSO_AUTH_TOKEN = process.env.TURSO_AUTH_TOKEN;
 
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 const PHOTON_URL = 'https://photon.komoot.io/api/';
@@ -172,6 +175,98 @@ function getPersonKey(person) {
     person.workplace,
     person.town
   ].map(normalizeText).join('|')).digest('hex');
+}
+
+function hasTursoDatabase() {
+  return Boolean(TURSO_DATABASE_URL && TURSO_AUTH_TOKEN);
+}
+
+const turso = hasTursoDatabase()
+  ? createClient({ url: TURSO_DATABASE_URL, authToken: TURSO_AUTH_TOKEN })
+  : null;
+
+function tursoEntryFromRow(row) {
+  return {
+    submission_id: String(row.submission_id),
+    name: String(row.name || ''),
+    id_number: String(row.id_number || ''),
+    phone: String(row.phone || ''),
+    email: String(row.email || ''),
+    last_degree: String(row.last_degree || ''),
+    town: String(row.town || ''),
+    workplace: String(row.workplace || ''),
+    role: String(row.role || ''),
+    education_level: String(row.education_level || ''),
+    entity_type: String(row.entity_type || ''),
+    context: String(row.context || ''),
+    boss_name: String(row.boss_name || ''),
+    boss_phone: String(row.boss_phone || ''),
+    location: {
+      latitude: Number(row.latitude),
+      longitude: Number(row.longitude),
+      matched_address: row.matched_address || null
+    },
+    status: String(row.status || ''),
+    submitted_at: row.submitted_at || null,
+    verified_at: row.verified_at || null
+  };
+}
+
+async function getTursoEntries(status) {
+  if (!turso) return [];
+  const result = await turso.execute({
+    sql: 'SELECT * FROM submissions WHERE status = ? ORDER BY submitted_at ASC',
+    args: [status]
+  });
+  return result.rows.map(tursoEntryFromRow);
+}
+
+async function findTursoPerson(person) {
+  if (!turso) return null;
+  const result = await turso.execute({
+    sql: 'SELECT submission_id FROM submissions WHERE id_number = ? OR email = ? LIMIT 1',
+    args: [person.id_number, person.email]
+  });
+  return result.rows[0] || null;
+}
+
+async function insertTursoSubmission(person, location, submittedAt) {
+  const submissionId = crypto.randomUUID();
+  await turso.execute({
+    sql: `INSERT INTO submissions (
+      submission_id, name, id_number, phone, email, last_degree, town, workplace,
+      role, education_level, entity_type, context, boss_name, boss_phone,
+      latitude, longitude, matched_address, status, submitted_at, verified_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending', ?, NULL)`,
+    args: [
+      submissionId, person.name, person.id_number, person.phone, person.email,
+      person.last_degree, person.town, person.workplace, person.role,
+      person.education_level, person.entity_type, person.context, person.boss_name,
+      person.boss_phone, location.latitude, location.longitude,
+      location.matched_address, submittedAt
+    ]
+  });
+  return submissionId;
+}
+
+async function verifyTursoSubmission(submissionId, person, location) {
+  const verifiedAt = new Date().toISOString();
+  const result = await turso.execute({
+    sql: `UPDATE submissions SET
+      name = ?, id_number = ?, phone = ?, email = ?, last_degree = ?, town = ?,
+      workplace = ?, role = ?, education_level = ?, entity_type = ?, context = ?,
+      boss_name = ?, boss_phone = ?, latitude = ?, longitude = ?,
+      matched_address = ?, status = 'verified', verified_at = ?
+      WHERE submission_id = ?`,
+    args: [
+      person.name, person.id_number, person.phone, person.email, person.last_degree,
+      person.town, person.workplace, person.role, person.education_level,
+      person.entity_type, person.context, person.boss_name, person.boss_phone,
+      location.latitude, location.longitude, location.matched_address, verifiedAt,
+      submissionId
+    ]
+  });
+  if (!result.rowsAffected) throw new Error('Turso submission was not found.');
 }
 
 function isAdmin(req) {
@@ -449,6 +544,12 @@ app.get('/api/teachers', async (req, res) => {
   const rawResults = [];
 
   try {
+    const tursoEntries = hasTursoDatabase()
+      ? {
+        pending: await getTursoEntries('pending'),
+        verified: await getTursoEntries('verified')
+      }
+      : { pending: [], verified: [] };
     const response = await axios({
       method: 'get',
       url: GOOGLE_SHEET_CSV_URL,
@@ -461,12 +562,24 @@ app.get('/api/teachers', async (req, res) => {
         rawResults.push(mapRowToCleanObject(rawRow));
       })
       .on('end', async () => {
-        const submittedData = Object.values(pendingEntries).map(entry => ({
-          ...entry.person,
-          location: entry.location,
-          pending: true
+        const verifiedData = tursoEntries.verified.map(entry => ({
+          ...entry,
+          verified: true
         }));
-        let filteredData = rawResults.concat(submittedData);
+        const submittedData = hasTursoDatabase()
+          ? tursoEntries.pending.map(entry => ({
+            ...entry,
+            pending: true
+          }))
+          : Object.values(pendingEntries).map(entry => ({
+            ...entry.person,
+            location: entry.location,
+            pending: true
+          }));
+        const currentSheetData = rawResults.filter(item => (
+          !verifiedData.some(entry => getPersonKey(entry) === getPersonKey(item))
+        ));
+        let filteredData = currentSheetData.concat(verifiedData, submittedData);
 
         // Apply filters first to reduce unnecessary geocoding requests
         const { context, entity_type, town, workplace, month, committee, search } = req.query;
@@ -515,8 +628,8 @@ app.get('/api/teachers', async (req, res) => {
           return {
             ...item,
             location: coords,
-            verified: Boolean(verifiedEntry),
-            pending: Boolean(pendingEntry)
+            verified: Boolean(item.verified || verifiedEntry),
+            pending: Boolean(item.pending || pendingEntry)
           };
         }));
 
@@ -536,7 +649,7 @@ app.get('/api/teachers', async (req, res) => {
   }
 });
 
-app.post('/api/submissions', (req, res) => {
+app.post('/api/submissions', async (req, res) => {
   const person = req.body?.person || {};
   const location = req.body?.location || {};
   const requiredFields = [
@@ -560,18 +673,30 @@ app.post('/api/submissions', (req, res) => {
 
   const cleanPerson = Object.fromEntries(requiredFields.map(field => [field, String(person[field]).trim()]));
   const key = getPersonKey(cleanPerson);
-  if (verifiedEntries[key] || pendingEntries[key]) {
+  if (verifiedEntries[key] || pendingEntries[key] || (hasTursoDatabase() && await findTursoPerson(cleanPerson))) {
     return res.status(409).json({ success: false, error: 'This person already has a submitted point.' });
+  }
+
+  const locationData = {
+    latitude,
+    longitude,
+    matched_address: 'Submitted for admin verification'
+  };
+  const submittedAt = new Date().toISOString();
+  try {
+    if (hasTursoDatabase()) {
+      const submissionId = await insertTursoSubmission(cleanPerson, locationData, submittedAt);
+      return res.status(201).json({ success: true, pending: true, submission_id: submissionId });
+    }
+  } catch (error) {
+    console.error('Could not save Turso submission:', error.message);
+    return res.status(500).json({ success: false, error: 'Could not save the submission.' });
   }
 
   pendingEntries[key] = {
     person: cleanPerson,
-    location: {
-      latitude,
-      longitude,
-      matched_address: 'Submitted for admin verification'
-    },
-    submitted_at: new Date().toISOString()
+    location: locationData,
+    submitted_at: submittedAt
   };
   try {
     savePendingEntries();
@@ -607,6 +732,18 @@ app.post('/api/admin/verify', (req, res) => {
   }
 
   const key = getPersonKey(person);
+  if (hasTursoDatabase()) {
+    return verifyTursoSubmission(person.submission_id, person, {
+      latitude,
+      longitude,
+      matched_address: String(location.matched_address || '')
+    })
+      .then(() => res.json({ success: true, verified: true }))
+      .catch(error => {
+        console.error('Could not verify Turso submission:', error.message);
+        res.status(500).json({ success: false, error: error.message });
+      });
+  }
   delete pendingEntries[key];
   verifiedEntries[key] = {
     person,

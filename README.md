@@ -20,3 +20,15 @@ The submission form collects personal contact information. Protect the data file
 ## Data and geocoding
 
 The server reads the published Google Sheet CSV and searches using `workplace, town, Colombia`, falling back to the town when a workplace cannot be found. Rows without a workplace or town are excluded.
+
+### Turso submissions storage
+
+To keep new submissions across Render restarts without a Render persistent disk, configure these Render environment variables:
+
+```text
+TURSO_DATABASE_URL=libsql://your-database.turso.io
+TURSO_AUTH_TOKEN=your-turso-auth-token
+ADMIN_PASSWORD=your-admin-password
+```
+
+The Turso database must contain a `submissions` table with the columns used by the app: `submission_id`, `name`, `id_number`, `phone`, `email`, `last_degree`, `town`, `workplace`, `role`, `education_level`, `entity_type`, `context`, `boss_name`, `boss_phone`, `latitude`, `longitude`, `matched_address`, `status`, `submitted_at`, and `verified_at`. When both Turso variables are present, the app uses Turso for new, pending, and verified submissions. Without them, it falls back to local JSON files.
