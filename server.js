@@ -3,6 +3,7 @@ const axios = require('axios');
 const csv = require('csv-parser');
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const app = express();
 const PORT = Number(process.env.PORT) || 3000;
@@ -11,6 +12,7 @@ app.use((req, res, next) => {
   next();
 });
 app.use(express.static(__dirname));
+app.use(express.json());
 
 // Google Sheet CSV URL
 const GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRwngq0R0jUfl3kmNyr-n0XSdf-vfr8qbgNaPUwCzr8bkH_LwAXLgG0Bl4erIBNXy6dnGdXOpksF1eO/pub?gid=572429484&single=true&output=csv';
@@ -20,7 +22,10 @@ const geocodeCache = new Map();
 const geocodeInFlight = new Map();
 const DATA_DIR = path.join(__dirname, 'data');
 const VERIFIED_LOCATIONS_PATH = path.join(DATA_DIR, 'verified-locations.json');
+const VERIFIED_ENTRIES_PATH = path.join(DATA_DIR, 'verified-entries.json');
+const PENDING_ENTRIES_PATH = path.join(DATA_DIR, 'pending-entries.json');
 const GEOCODE_CACHE_PATH = path.join(DATA_DIR, 'geocode-cache.json');
+const adminSessions = new Set();
 
 const NOMINATIM_URL = 'https://nominatim.openstreetmap.org/search';
 const PHOTON_URL = 'https://photon.komoot.io/api/';
@@ -123,6 +128,57 @@ function loadVerifiedLocations() {
   }
 }
 
+function loadVerifiedEntries() {
+  try {
+    const fileContents = fs.readFileSync(VERIFIED_ENTRIES_PATH, 'utf8');
+    const entries = JSON.parse(fileContents);
+    return entries && typeof entries === 'object' ? entries : {};
+  } catch (error) {
+    if (error.code !== 'ENOENT') {
+      console.error(`Could not load ${path.basename(VERIFIED_ENTRIES_PATH)}:`, error.message);
+    }
+    return {};
+  }
+}
+
+function loadPendingEntries() {
+  try {
+    const fileContents = fs.readFileSync(PENDING_ENTRIES_PATH, 'utf8');
+    const entries = JSON.parse(fileContents);
+    return entries && typeof entries === 'object' ? entries : {};
+  } catch (error) {
+    if (error.code !== 'ENOENT') {
+      console.error(`Could not load ${path.basename(PENDING_ENTRIES_PATH)}:`, error.message);
+    }
+    return {};
+  }
+}
+
+function saveVerifiedEntries() {
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.writeFileSync(VERIFIED_ENTRIES_PATH, JSON.stringify(verifiedEntries, null, 2));
+}
+
+function savePendingEntries() {
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.writeFileSync(PENDING_ENTRIES_PATH, JSON.stringify(pendingEntries, null, 2));
+}
+
+function getPersonKey(person) {
+  return crypto.createHash('sha256').update([
+    person.id_number,
+    person.email,
+    person.name,
+    person.workplace,
+    person.town
+  ].map(normalizeText).join('|')).digest('hex');
+}
+
+function isAdmin(req) {
+  return Boolean(process.env.ADMIN_PASSWORD)
+    && adminSessions.has(req.get('x-admin-session'));
+}
+
 function loadGeocodeCache() {
   try {
     const fileContents = fs.readFileSync(GEOCODE_CACHE_PATH, 'utf8');
@@ -147,6 +203,8 @@ function saveGeocodeCache() {
 }
 
 const verifiedLocations = loadVerifiedLocations();
+const verifiedEntries = loadVerifiedEntries();
+const pendingEntries = loadPendingEntries();
 const cachedGeodata = loadGeocodeCache();
 for (const [key, value] of Object.entries(cachedGeodata)) {
   geocodeCache.set(key, value);
@@ -185,6 +243,14 @@ function getVerifiedLocation(workplace, town) {
   }
 
   return null;
+}
+
+function getVerifiedEntry(person) {
+  return verifiedEntries[getPersonKey(person)] || null;
+}
+
+function getPendingEntry(person) {
+  return pendingEntries[getPersonKey(person)] || null;
 }
 
 function normalizedIncludes(haystack, needle) {
@@ -395,7 +461,12 @@ app.get('/api/teachers', async (req, res) => {
         rawResults.push(mapRowToCleanObject(rawRow));
       })
       .on('end', async () => {
-        let filteredData = rawResults;
+        const submittedData = Object.values(pendingEntries).map(entry => ({
+          ...entry.person,
+          location: entry.location,
+          pending: true
+        }));
+        let filteredData = rawResults.concat(submittedData);
 
         // Apply filters first to reduce unnecessary geocoding requests
         const { context, entity_type, town, workplace, month, committee, search } = req.query;
@@ -437,10 +508,15 @@ app.get('/api/teachers', async (req, res) => {
 
         // Start lookups together; the geocoder queues still enforce provider rate limits.
         const enrichedData = await Promise.all(filteredData.map(async (item) => {
-          const coords = await getCoordinates(item.workplace, item.town);
+          const verifiedEntry = getVerifiedEntry(item);
+          const pendingEntry = getPendingEntry(item);
+          const coords = verifiedEntry?.location || pendingEntry?.location
+            || item.location || await getCoordinates(item.workplace, item.town);
           return {
             ...item,
-            location: coords
+            location: coords,
+            verified: Boolean(verifiedEntry),
+            pending: Boolean(pendingEntry)
           };
         }));
 
@@ -457,6 +533,96 @@ app.get('/api/teachers', async (req, res) => {
 
   } catch (error) {
     res.status(500).json({ success: false, message: 'Failed to stream Google Sheet data' });
+  }
+});
+
+app.post('/api/submissions', (req, res) => {
+  const person = req.body?.person || {};
+  const location = req.body?.location || {};
+  const requiredFields = [
+    'name', 'id_number', 'phone', 'email', 'last_degree', 'town', 'workplace',
+    'role', 'education_level', 'entity_type', 'context', 'boss_name', 'boss_phone'
+  ];
+  const missingField = requiredFields.find(field => !String(person[field] || '').trim());
+  const latitude = Number(location.latitude);
+  const longitude = Number(location.longitude);
+  const validEnums = ['Entidad publica', 'Entidad privada'];
+  const validContexts = ['Rural', 'Urbano'];
+
+  if (missingField || !Number.isFinite(latitude) || latitude < -90 || latitude > 90
+    || !Number.isFinite(longitude) || longitude < -180 || longitude > 180
+    || !validEnums.includes(person.entity_type) || !validContexts.includes(person.context)) {
+    return res.status(400).json({
+      success: false,
+      error: 'Complete all fields, choose valid options, and provide valid coordinates.'
+    });
+  }
+
+  const cleanPerson = Object.fromEntries(requiredFields.map(field => [field, String(person[field]).trim()]));
+  const key = getPersonKey(cleanPerson);
+  if (verifiedEntries[key] || pendingEntries[key]) {
+    return res.status(409).json({ success: false, error: 'This person already has a submitted point.' });
+  }
+
+  pendingEntries[key] = {
+    person: cleanPerson,
+    location: {
+      latitude,
+      longitude,
+      matched_address: 'Submitted for admin verification'
+    },
+    submitted_at: new Date().toISOString()
+  };
+  try {
+    savePendingEntries();
+    res.status(201).json({ success: true, pending: true });
+  } catch (error) {
+    res.status(500).json({ success: false, error: 'Could not save the submission.' });
+  }
+});
+
+app.post('/api/admin/login', (req, res) => {
+  if (!process.env.ADMIN_PASSWORD) {
+    return res.status(503).json({ success: false, error: 'ADMIN_PASSWORD is not configured.' });
+  }
+  if (req.body?.password !== process.env.ADMIN_PASSWORD) {
+    return res.status(401).json({ success: false, error: 'Invalid admin password.' });
+  }
+  const session = crypto.randomBytes(32).toString('hex');
+  adminSessions.add(session);
+  res.json({ success: true, session });
+});
+
+app.post('/api/admin/verify', (req, res) => {
+  if (!isAdmin(req)) {
+    return res.status(401).json({ success: false, error: 'Admin authentication required.' });
+  }
+
+  const { person, location } = req.body || {};
+  const latitude = Number(location?.latitude);
+  const longitude = Number(location?.longitude);
+  if (!person || !Number.isFinite(latitude) || latitude < -90 || latitude > 90
+    || !Number.isFinite(longitude) || longitude < -180 || longitude > 180) {
+    return res.status(400).json({ success: false, error: 'A person and valid coordinates are required.' });
+  }
+
+  const key = getPersonKey(person);
+  delete pendingEntries[key];
+  verifiedEntries[key] = {
+    person,
+    location: {
+      latitude,
+      longitude,
+      matched_address: String(location.matched_address || '')
+    },
+    verified_at: new Date().toISOString()
+  };
+  try {
+    savePendingEntries();
+    saveVerifiedEntries();
+    res.json({ success: true, verified: true });
+  } catch (error) {
+    res.status(500).json({ success: false, error: 'Could not save the verified entry.' });
   }
 });
 

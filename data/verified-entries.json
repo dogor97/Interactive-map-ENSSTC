@@ -1,0 +1,1858 @@
+{
+  "6fda658aab8cc36fa3ce20b798f5a913e377060677542d7d44d5fcef6929b632": {
+    "person": {
+      "name": "Juan Manuel sarmiento",
+      "id_number": "1005302341",
+      "phone": "3224525720",
+      "email": "juan1manuel108@gmail.com",
+      "last_degree": "Normalista superior ",
+      "town": "Foz do Iguaçu- Parana - Brasil",
+      "workplace": "No aplica",
+      "role": "Estudiante ",
+      "education_level": "No aplica ",
+      "entity_type": "No aplica ",
+      "context": "No aplica ",
+      "boss_name": "No aplica ",
+      "boss_phone": "No aplica",
+      "location": {
+        "latitude": -25.5304023,
+        "longitude": -54.5830692,
+        "matched_address": "Foz do Iguaçu, Paraná, Brasil"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": -25.5304023,
+      "longitude": -54.5830692,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:45:44.082Z"
+  },
+  "8377425a714a7ddf874d011763ece5567c59db91cf9403577b3b0e5fdf91e0d5": {
+    "person": {
+      "name": "Jorge Andrés Basto Cuadros",
+      "id_number": "1098130056",
+      "phone": "3209370773",
+      "email": "jorgeandres29.02@gmail.com",
+      "last_degree": "Normalista superior ",
+      "town": "Inírida - Guainía",
+      "workplace": "Secretaría de educación Guainia",
+      "role": "Docente ",
+      "education_level": "Educación media, Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Oscar Yarleison Serna Rivas",
+      "boss_phone": "3104552386",
+      "location": {
+        "latitude": 3.866022,
+        "longitude": -67.925612,
+        "matched_address": "Secretaria de Educación Guainía, Inirida Guainía, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 3.866022,
+      "longitude": -67.925612,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:45:40.380Z"
+  },
+  "7bcaf58c31943e6abd226a8f28f85b9b948a81aee6be2ab39e2879b71feb1c77": {
+    "person": {
+      "name": "César Eduardo Moreno Flórez",
+      "id_number": "1097096593",
+      "phone": "3213524636",
+      "email": "morenocesareduardo9@gmail.com",
+      "last_degree": "Normalista superior",
+      "town": "Planadas - Tolima",
+      "workplace": "Colegio libertad",
+      "role": "Maestro",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Yeison Ordoñez ",
+      "boss_phone": " 312 3880015",
+      "location": {
+        "latitude": 3.194959,
+        "longitude": -75.645312,
+        "matched_address": "Colegio Libertad, Planadas Tolima, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 3.194959,
+      "longitude": -75.645312,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:45:29.422Z"
+  },
+  "d52e4338cb42535ed99330f1b620eb78373fc5a4896588fac0be2188a92f2609": {
+    "person": {
+      "name": "Nhora Inés Alvarado Bautista",
+      "id_number": "28068249",
+      "phone": "3132610392",
+      "email": "nhora2509@hotmail. Com",
+      "last_degree": "Maestro bachiller ",
+      "town": "Villavicencio - Meta",
+      "workplace": "Pensionada. Colegio Departamental La Esperanza",
+      "role": "Pensionada ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": null,
+      "boss_phone": null,
+      "location": {
+        "latitude": 4.1347644,
+        "longitude": -73.6201517,
+        "matched_address": "Villavicencio, Villavicencio, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.131451,
+      "longitude": -73.634634,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:47:00.726Z"
+  },
+  "93e486b8047b07ac45536a43e7cc8091983c811f8e9b5bb097f963feb15ba8ce": {
+    "person": {
+      "name": "Fayber Andres Carvajal Villamizar",
+      "id_number": "1007432869",
+      "phone": "3182208824",
+      "email": "fayberandress4@gmail.com",
+      "last_degree": "Licenciado",
+      "town": "Paratebueno - Cundinamarca",
+      "workplace": "Secretaria de educación de Cundinamarca",
+      "role": "Docente ",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Oscar Betancourt ",
+      "boss_phone": "+57 313 2629412",
+      "location": {
+        "latitude": 4.3765197,
+        "longitude": -73.2125493,
+        "matched_address": "Paratebueno, Cundinamarca, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.374916,
+      "longitude": -73.212357,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:48:11.741Z"
+  },
+  "2bb9feaa875c8883e17b714404c2bdd1c829bda85d6666e33a92e3379fa55827": {
+    "person": {
+      "name": "Magda Liliana Calderón Sepúlveda",
+      "id_number": "1093788213",
+      "phone": "3102923803",
+      "email": "magda.calderon@uptc.edu.co",
+      "last_degree": "Especialización en Didáctica de la Matemática para Básica",
+      "town": "Paratebueno - Cundinamarca",
+      "workplace": "IED Josué Manrique Sede Jorge Eliecer Gaitán",
+      "role": "Docente",
+      "education_level": "Educación preescolar",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Cristian Camilo Rodriguez",
+      "boss_phone": "3204400124",
+      "location": {
+        "latitude": 4.489511,
+        "longitude": -73.133232,
+        "matched_address": "Institución Educativa Departamental Josué Manrique Sede Jorge Eliécer Gaitán, Paratebueno Cundinamarca, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.489511,
+      "longitude": -73.133232,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:48:56.782Z"
+  },
+  "06c599213af65c8749f37e524928d6f9be0b378bd5269cc88850b5046a58f03b": {
+    "person": {
+      "name": "Yudith Angelica Basto Ortiz",
+      "id_number": "1098131541",
+      "phone": "3163275257",
+      "email": "angelica0508ortiz@gmail.com",
+      "last_degree": "Especialista en didáctica y Tic",
+      "town": "Orocue - Casanare",
+      "workplace": "Sec Casanare",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luisa Acero",
+      "boss_phone": "+57 310 5593014",
+      "location": {
+        "latitude": 5.348566,
+        "longitude": -72.400953,
+        "matched_address": "Secretaria de Educación Casanare, Yopal Casanare, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.791081,
+      "longitude": -71.33691,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:49:44.447Z"
+  },
+  "f88d28aded5f577a4e81c77973fc3a93ea7fff0bb5fd6db3dd805151b2581515": {
+    "person": {
+      "name": "Myriam Elizabeth Villamizar Rangel",
+      "id_number": "1098130422",
+      "phone": "3144175600",
+      "email": "lagunitasalto2010@gmail.com",
+      "last_degree": "Licenciatura en educación física recreación y deporte ",
+      "town": "San Juan de Rioseco - Cundinamarca",
+      "workplace": "FEC",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Nohora Martínez Arevalo",
+      "boss_phone": "3202369592",
+      "location": {
+        "latitude": 4.845464,
+        "longitude": -74.622442,
+        "matched_address": "San Juan de Rioseco, Cundinamarca, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.845464,
+      "longitude": -74.622442,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:50:10.661Z"
+  },
+  "a4d43f3911ad5cf613f98d5e344ecca2c8eaab8b23035fc58bb872443b7bce63": {
+    "person": {
+      "name": "Carlos Eduardo Basto Basto",
+      "id_number": "1005302137",
+      "phone": "3112969194",
+      "email": "carlosebasto@gmail.com",
+      "last_degree": "Normalista superior y estudio ingeniería en Sistemas ",
+      "town": "Cimitarra - Santander",
+      "workplace": "Institución educativa San Fernando",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Javier Guerrero ",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.238894,
+        "longitude": -74.265905,
+        "matched_address": "Institución Educativa San Fernando, Cimitarra Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.238894,
+      "longitude": -74.265905,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:50:56.445Z"
+  },
+  "85396087e32c32dfa40b523d6c5217359e1ee59ba7430af7813abe2d893258cc": {
+    "person": {
+      "name": "Angie Katherine Sánchez Flórez",
+      "id_number": "1096956204",
+      "phone": "3212326203",
+      "email": "katthy048@gmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "El Peñón - Santander",
+      "workplace": "Institución Educativa Río Blanco",
+      "role": "Docente ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Deiver Barbosa",
+      "boss_phone": "311 2519910",
+      "location": {
+        "latitude": 6.09953,
+        "longitude": -73.900079,
+        "matched_address": "Institución Educativa Rio Blanco, El Peñón Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.09953,
+      "longitude": -73.900079,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:51:29.359Z"
+  },
+  "d8a8ff201bd1a87bb39137a331a05e3ec937ef88c9823b478619934df3ac72e5": {
+    "person": {
+      "name": "Milene Calderón Calderón",
+      "id_number": "28068932",
+      "phone": "3212171532",
+      "email": "calderoncalderonmilene903@gmail.com",
+      "last_degree": "Maestría en uso de las TIC para el aprendizaje ",
+      "town": "El Peñón - Santander",
+      "workplace": "I. E. San Pedro de la Tigra",
+      "role": "Docente",
+      "education_level": "Educación preescolar",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Héctor Guillermo Mancera Jurado",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.0557588,
+        "longitude": -73.8149932,
+        "matched_address": "El Peñón, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.0557588,
+      "longitude": -73.8149932,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:51:42.104Z"
+  },
+  "84259e3c767705523cbee48678d86b53319dd6d6c8d39ed271c97b44f189c6f4": {
+    "person": {
+      "name": "Dalfy Dayana Calderón Antolínez",
+      "id_number": "1098131190",
+      "phone": "3214960108",
+      "email": "dalfydayana09@gmail.com",
+      "last_degree": "Licenciada en Pedagogía Infantil ",
+      "town": "Landázuri - Santander",
+      "workplace": "Secretaria de Educación de Santander",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Fanny Maritza Díaz Torres ",
+      "boss_phone": "3125872950",
+      "location": {
+        "latitude": 6.2205334,
+        "longitude": -73.8113754,
+        "matched_address": "Landázuri, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.2205334,
+      "longitude": -73.8113754,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:51:51.281Z"
+  },
+  "d888b55baecadb268d0fac99e1f0989905125df757cc1e0ce326c86f0fdb81ce": {
+    "person": {
+      "name": "Geraldyn Lorena Ayala Botello",
+      "id_number": "1101686481",
+      "phone": "3247280835",
+      "email": "e.geraldynlorena.ayalabotello@santander.edu.co",
+      "last_degree": "Maestra Normalista Superior ",
+      "town": "Santa Rosa del sur - Bolivar",
+      "workplace": "Colegio pedagógico Rodolfo Llinás",
+      "role": "Docente titular ",
+      "education_level": "Educación preescolar",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Magda González ",
+      "boss_phone": "+57 321 2788832",
+      "location": {
+        "latitude": 7.962981,
+        "longitude": -74.050981,
+        "matched_address": "Colegio Pedagogico Rodolfo Llinas, Santa Rosa del Sur Bolívar, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.962981,
+      "longitude": -74.050981,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:52:02.426Z"
+  },
+  "54f036a5634a2562e2290e2bab38bcc5971b9c7933e116f1f3eeea814e0dda75": {
+    "person": {
+      "name": "Gustavo Álvaro Cobaria Cobaria",
+      "id_number": "9466909",
+      "phone": "3124529388",
+      "email": "gustavocobaria@hotmail.com",
+      "last_degree": "Licenciado en etnoedicacion",
+      "town": "Cubara - Boyaca",
+      "workplace": "Institución Educativa Kerá Shikará",
+      "role": "Coordinador de Disciplina",
+      "education_level": "Educación propia u'wa",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Domingo Buitrago Cobaria",
+      "boss_phone": "3118519346",
+      "location": {
+        "latitude": 7.001806,
+        "longitude": -72.108139,
+        "matched_address": "Institución Educativa Kera Shikara, Cubara Boyacá, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.001806,
+      "longitude": -72.108139,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:52:18.715Z"
+  },
+  "9e6c8d21071bd37f8cac5b694ebaa6e2383066355db1f6a92d4c700954b00726": {
+    "person": {
+      "name": "Elmer Alonso Ortiz Antolinez",
+      "id_number": "1096956214",
+      "phone": "3223786153",
+      "email": "elmeral27@gmail.com",
+      "last_degree": "Licenciado en ciencias sociales ",
+      "town": "Puerto Wilches - Santander",
+      "workplace": "Colegio Integrado sede E",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Bladimir Manrique ",
+      "boss_phone": "3214683272",
+      "location": {
+        "latitude": 7.348352,
+        "longitude": -73.896062,
+        "matched_address": "Colegio Oficial Integrado, Puerto Wilches Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.348352,
+      "longitude": -73.896062,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:52:29.796Z"
+  },
+  "501c51b0aa2d752d9580387f8f13ac839cd9cc2e4a13a494e380b7b5ff37609b": {
+    "person": {
+      "name": "Mabel Lizeth Correa Fernández",
+      "id_number": "1098131998",
+      "phone": "3218016374",
+      "email": "Mabelicofe16@gmail.com",
+      "last_degree": "Magister en Educación ",
+      "town": "Barrancabermeja - Santander",
+      "workplace": "Secretaria Distrital de Barrancabermeja",
+      "role": "Docente",
+      "education_level": "Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Marcolino Arias Garnica ",
+      "boss_phone": "300 6188598",
+      "location": {
+        "latitude": 7.060684,
+        "longitude": -73.872314,
+        "matched_address": "Secretaria Distrital de Educación Barrancabermeja, Barrancabermeja Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.060684,
+      "longitude": -73.872314,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:52:39.626Z"
+  },
+  "7df4928ecf030f8b29ef3bebfc8465f613faa6ff037df8f4d94fcfc37ad68ac4": {
+    "person": {
+      "name": "Diana Julieth Ortiz Lizcano",
+      "id_number": "1098131261",
+      "phone": "3102382204",
+      "email": "dianaor860@gmail.com",
+      "last_degree": "Doctora en educación ",
+      "town": "Barrancabermeja - Santander",
+      "workplace": "IE José Antonio Galán",
+      "role": "Docente ",
+      "education_level": "Educación media, Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Oscar Briñez ",
+      "boss_phone": "‪+57 311 5217157‬",
+      "location": {
+        "latitude": 7.0673313,
+        "longitude": -73.8525627,
+        "matched_address": "Barrancabermeja, Comuna 2 de Barrancabermeja, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.0673313,
+      "longitude": -73.8525627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:52:45.240Z"
+  },
+  "23b672ac88c1142d34aec070b7be27606f847d80f728604dac6cbd68eb54acf8": {
+    "person": {
+      "name": "Nydia Mabel Carvajal González",
+      "id_number": "1098131177",
+      "phone": "3024209526",
+      "email": "nicarvajalgonzalez.23@gmail.com",
+      "last_degree": "Licenciada en Educación Básica ",
+      "town": "Rionegro - Santander",
+      "workplace": "Colegio Juan Pablo Segundo",
+      "role": "Docente",
+      "education_level": "Educación preescolar",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Orlando Mosquera Galvis",
+      "boss_phone": "316 3384338",
+      "location": {
+        "latitude": 7.4792888,
+        "longitude": -73.3827006,
+        "matched_address": "Rionegro, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.609832,
+      "longitude": -73.575857,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:54:14.848Z"
+  },
+  "ae25a4d79407471ff571e1518c6b3f1c043536a0abd907ee93a296e0716a8414": {
+    "person": {
+      "name": "María Edilia Calderón Basto",
+      "id_number": "63395473",
+      "phone": "3212280442",
+      "email": "maedcb15@gmail.com",
+      "last_degree": "Lic en educación física recreación y deporte ",
+      "town": "Socorro - Santander",
+      "workplace": "Instituto técnico industrial monseñor Carlos Ardila García",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Joel Cala Calvete",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.46654,
+        "longitude": -73.257079,
+        "matched_address": "Instituto Tecnico Industrial Monsenor Carlos Ardila Garcia, Socorro Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.46654,
+      "longitude": -73.257079,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:55:01.009Z"
+  },
+  "710b22f2cc4bcc94dc5d82a7c3b1f128b78484d6952fd327418b43a3c32393b2": {
+    "person": {
+      "name": "Deimer Eduardo Pacheco Picon",
+      "id_number": "1096949177",
+      "phone": "3227373168",
+      "email": "r10deimer@hotmail.com",
+      "last_degree": "Magister ",
+      "town": "El Carmen de Chucuri - Santander",
+      "workplace": "SES",
+      "role": "Docente ",
+      "education_level": "Educación media",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Carlos Mario Gómez García ",
+      "boss_phone": "3133236993",
+      "location": {
+        "latitude": 6.6986924,
+        "longitude": -73.5115695,
+        "matched_address": "El Carmen de Chucurí, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.6986924,
+      "longitude": -73.5115695,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:56:03.255Z"
+  },
+  "8a89d2c7a712541e7baba8e64ae7ab647a47016b0f73ccebc6b31e72546c44b1": {
+    "person": {
+      "name": "Margie Yasmín Basto Méndez",
+      "id_number": "1096955376",
+      "phone": "3228385515",
+      "email": "bastomendezm@gmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "El Carmen de Chucuri - Santander",
+      "workplace": "Institución educativa Cirales Sede L Divino Niño",
+      "role": "Docente ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "María del Rosario Viviescas ",
+      "boss_phone": " 313 4603317",
+      "location": {
+        "latitude": 6.670924,
+        "longitude": -73.528646,
+        "matched_address": "Institución Educativa Cirales Sede L Divino Niño, El Carmen de Chucurí Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.670924,
+      "longitude": -73.528646,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:56:39.703Z"
+  },
+  "b1f7841dcd4f9fb5a417e290c84880339183b2165c8c13da82804185c9c3db30": {
+    "person": {
+      "name": "Florinda Alvarado Rubiano",
+      "id_number": "63395948",
+      "phone": "3134163289",
+      "email": "florindaalvadorubiano@gmail.com",
+      "last_degree": "Magister en  Gestión de la Educación ",
+      "town": "San Vicente de Chucuri - Santander",
+      "workplace": "Secretaria de Educación. Institución Educativa Miradores de Llana Caliente Sede 16",
+      "role": "Docente de aula ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Martha Teresa Joya Ruíz ",
+      "boss_phone": "3105751157",
+      "location": {
+        "latitude": 6.9287793,
+        "longitude": -73.5207543,
+        "matched_address": "San Vicente de Chucurí, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.9287793,
+      "longitude": -73.5207543,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:57:33.667Z"
+  },
+  "593a9c296ffd051f4095b594885a415fc8d0ef8a9a2c9b24ee0d7ea399bb78e3": {
+    "person": {
+      "name": "Diana Maritza Castro Peña",
+      "id_number": "1098131018",
+      "phone": "3102780709",
+      "email": "dianitamarizacas@gmail.com",
+      "last_degree": "Especialista en pedagogía de la Lengua Castellana y literatura.",
+      "town": "California - Santander",
+      "workplace": "Colegio integrado San Antonio",
+      "role": "Docente ",
+      "education_level": "Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Luis Ernesto Rangel ",
+      "boss_phone": " 319 4598456",
+      "location": {
+        "latitude": 7.347539,
+        "longitude": -72.946944,
+        "matched_address": "Colegio Integrado San Antonio, California Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.347539,
+      "longitude": -72.946944,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:57:59.999Z"
+  },
+  "3d6538d14cfb48c4035234354590f1f2aaf42f2210ae43f8afd920c9871e633a": {
+    "person": {
+      "name": "Rosa Aura Cáceres Peña",
+      "id_number": "63398147",
+      "phone": "3143976486",
+      "email": "aura91183@hotmail.com",
+      "last_degree": "Especialista en Informática para el aprendizaje en red",
+      "town": "Rionegro - Santander",
+      "workplace": "Colegio Llano de palmas",
+      "role": "Docente de aula",
+      "education_level": "Educación preescolar",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Amanda Lucia Martínez Caceres",
+      "boss_phone": "3104526670",
+      "location": {
+        "latitude": 7.2394451,
+        "longitude": -73.2051046,
+        "matched_address": "Colegio Llano de Palmas, Rionegro Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.314742,
+      "longitude": -73.178334,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:59:17.353Z"
+  },
+  "0481f7cac5cf68ab7d693f8398f819d8edaece34df5a98d8e71b722bbb849c34": {
+    "person": {
+      "name": "Ingrid Yanira Pinzón Godoy",
+      "id_number": "1096952861",
+      "phone": "3215798425",
+      "email": "ingridyanira0212@hotmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "Lebrija - Santander",
+      "workplace": "Colegio Portugal",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Leonardo Prada Martínez ",
+      "boss_phone": "3005722482",
+      "location": {
+        "latitude": 7.1585478,
+        "longitude": -73.2810706,
+        "matched_address": "Colegio Portugal, Lebrija Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.156238,
+      "longitude": -73.281111,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T16:59:50.482Z"
+  },
+  "086ea5b79cd9e18b76f13f4e126edeedc22ecb66706c2617aa34cd2c0350001a": {
+    "person": {
+      "name": "Nohora Cristina Manosalva Carvajal",
+      "id_number": "1098131133",
+      "phone": "3202012130",
+      "email": "nmanosalvacarvajal@gmail.com",
+      "last_degree": "Magister en educación ",
+      "town": "Capitanejo - Santander",
+      "workplace": "Institución educativa Los Molinos",
+      "role": "Docente de aula ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Rosario Delgado Rojas ",
+      "boss_phone": "3112320354",
+      "location": {
+        "latitude": 6.487888,
+        "longitude": -72.658725,
+        "matched_address": "Institución Educativa Los Molinos, Capitanejo Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.487888,
+      "longitude": -72.658725,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:00:35.492Z"
+  },
+  "46dab294b0a7ebaa578b23316d8243c574f4a7cae0de040e763d8770317ce92e": {
+    "person": {
+      "name": "Yuli Milena Rodríguez Flórez",
+      "id_number": "1098131271",
+      "phone": "3112035341",
+      "email": "rodriguezyu93@gmail.com",
+      "last_degree": "Licenciada en Pedagogía Infantil ",
+      "town": "Covarachía - Boyacá",
+      "workplace": "Alcaldía Municipal",
+      "role": "Auxiliar Administrativa ",
+      "education_level": "Educación media",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Guillermo García Salazar ",
+      "boss_phone": "3102822376",
+      "location": {
+        "latitude": 6.5003,
+        "longitude": -72.7389,
+        "matched_address": "Alcaldia Municipal, Covarachia Boyacá, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.5003,
+      "longitude": -72.7389,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:00:42.955Z"
+  },
+  "ac9bc093e8ab669cef4fe346d8b4115c5b52d93ee22724aadee094d654be9186": {
+    "person": {
+      "name": "RUBY CAROLINA SILVA SALINAS",
+      "id_number": "1098131095",
+      "phone": "3197987093",
+      "email": "pipe132015@outlook.es",
+      "last_degree": "Licenciada en educación básica con énfasis en  educación física, recreación  y deportes. ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Liceo Montessoriano",
+      "role": "Docente ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "María Patricia Hernández Martínez ",
+      "boss_phone": null,
+      "location": {
+        "latitude": 7.085476,
+        "longitude": -73.111234,
+        "matched_address": "Liceo Montessoriano, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.085476,
+      "longitude": -73.111234,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:00:55.079Z"
+  },
+  "f90a00ddd818ebdf9af7fe7cbce1d14f3f449503df831ffeabd21ef8c5efb88f": {
+    "person": {
+      "name": "Karen Natalya Rojas Pacheco",
+      "id_number": "1193520468",
+      "phone": "3203988300",
+      "email": "kr4746515@gmail.com",
+      "last_degree": "Normalista superior ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Colegio el delfin del saber",
+      "role": "Docente",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Azucena Mora ",
+      "boss_phone": "3102717369",
+      "location": {
+        "latitude": 7.101839,
+        "longitude": -73.129311,
+        "matched_address": "Colegio El Delfín del Saber, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.101839,
+      "longitude": -73.129311,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:01:05.932Z"
+  },
+  "4d3b8224af28d32735f0b40f6494085ea10a77a3a893f586843e306bc0a70cd2": {
+    "person": {
+      "name": "Nubia Mayerly Cordon Bastp",
+      "id_number": "37864359",
+      "phone": "3123867964",
+      "email": "nmayecordon@gmail.com",
+      "last_degree": "Especialista en gerencia de instituciones de salud ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Centros Médicos Colsanitas",
+      "role": "Médico ",
+      "education_level": "Esoecuslistas en gerencia hospitalaria ",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Luis Enrique Ladino ",
+      "boss_phone": "Na ",
+      "location": {
+        "latitude": 7.11553,
+        "longitude": -73.11566,
+        "matched_address": "Centro Medico Colsanitas, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.11553,
+      "longitude": -73.11566,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:01:09.609Z"
+  },
+  "9c7193a33c4ae6a8d98e8d70c1214bd73578b314f20daf264fe84bbbc82a5750": {
+    "person": {
+      "name": "Noraima Fernández Herrera",
+      "id_number": "1098131465",
+      "phone": "3103216401",
+      "email": "norafernandez129@gmail.com",
+      "last_degree": "Licenciada en Pedagogía Infantil ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Gobernación de Santander",
+      "role": "Profesional Universitario ",
+      "education_level": "N/A",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "N/A",
+      "boss_phone": "N/A",
+      "location": {
+        "latitude": 7.115857,
+        "longitude": -73.129738,
+        "matched_address": "Gobernación de Santander, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.115857,
+      "longitude": -73.129738,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:01:18.820Z"
+  },
+  "dfd60afba30943346d62fed49ab3aeb1c165da58bdd4cc7606000601131d766a": {
+    "person": {
+      "name": "Pedro Conde Amorocho",
+      "id_number": "5613926",
+      "phone": "3107874653",
+      "email": "condeamorocho1@gmail.com",
+      "last_degree": "Bachiller pedagógico ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Gobernación de Santander",
+      "role": "Coordinador sala de crisis oficina para la gestión del riesgo de desastres de Santander ",
+      "education_level": "Sector público ",
+      "entity_type": null,
+      "context": null,
+      "boss_name": null,
+      "boss_phone": null,
+      "location": {
+        "latitude": 7.115857,
+        "longitude": -73.129738,
+        "matched_address": "Gobernación de Santander, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.115857,
+      "longitude": -73.129738,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:01:24.227Z"
+  },
+  "a7ea06d281122728b3a2acc62527336f285cdf87361a0e9a38033c1302608d87": {
+    "person": {
+      "name": "Christofer Anderson Rodríguez Cárdenas",
+      "id_number": "1007536529",
+      "phone": "3506089927",
+      "email": "rcristofer724@gmail.com",
+      "last_degree": "Normalista superior",
+      "town": "Bucaramanga - Santander",
+      "workplace": "Universidad Autónoma de Bucaramanga",
+      "role": "Soporte y mantenimiento de equipos tecnológicos en las diferentes sedes de la UNAB.",
+      "education_level": "Técnico ",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Juan Camilo Montoya Bozzo - Rector",
+      "boss_phone": null,
+      "location": {
+        "latitude": 7.1274586,
+        "longitude": -73.1191299,
+        "matched_address": "Bucaramanga, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.116871,
+      "longitude": -73.105206,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:02:47.696Z"
+  },
+  "6e8b0c14a042354042c28889075907a6db8478046b8b8d396b6f447345d9da1d": {
+    "person": {
+      "name": "Anyi Jimena Correa Ramírez",
+      "id_number": "1005230545",
+      "phone": "3103055239",
+      "email": "anyijimena30@gmail.com",
+      "last_degree": "Licenciada en Educación Infantil ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "ICBF",
+      "role": "Agente Educativa ",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Nancy Castiblanco ",
+      "boss_phone": "3178210740",
+      "location": {
+        "latitude": 7.144508,
+        "longitude": -73.131151,
+        "matched_address": "ICBF Regional Santander, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.144508,
+      "longitude": -73.131151,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:02:54.699Z"
+  },
+  "e0e1f25a6d25fa32613bd04c38009ae38cae886a5e012e92c75150a70df61a2a": {
+    "person": {
+      "name": "Cristian Leonardo Calderón Calderón",
+      "id_number": "1005302183",
+      "phone": "3223139979",
+      "email": "calderon25leo@gmail.com",
+      "last_degree": "Licenciado en educación infantil ",
+      "town": "Bucaramanga - Santander",
+      "workplace": "I.E SANTO ANGEL",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Luis Germán Cifuentes ",
+      "boss_phone": null,
+      "location": {
+        "latitude": 7.149979,
+        "longitude": -73.130824,
+        "matched_address": "Institución Educativa Santo Angel, Bucaramanga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 7.149979,
+      "longitude": -73.130824,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:02:56.317Z"
+  },
+  "4ebc393d589381d275f5d94fa2ac3d45a3b2e8e11bf81392e6e0052aa40ca374": {
+    "person": {
+      "name": "ERVIN EDUARDO CHIVATA RAMÍREZ",
+      "id_number": "1098130504",
+      "phone": "3213903128",
+      "email": "ervinechivata@gmail.com",
+      "last_degree": "Magister en TIC para la Educación.",
+      "town": "Santa Bárbara - Santander",
+      "workplace": "Instituto técnico agrícola Rafael Ortiz González",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Angel Edelmiro Ortega Rubio ",
+      "boss_phone": "3123625094",
+      "location": {
+        "latitude": 6.990932,
+        "longitude": -72.906391,
+        "matched_address": "Instituto Tecnico Agricola Rafael Ortiz González, Santa Barbara Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.990932,
+      "longitude": -72.906391,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:03:06.992Z"
+  },
+  "0fa2124b69fdb851715ffeb479d4eb6a383a98b01c66baf8c0edb6fd4896c3d8": {
+    "person": {
+      "name": "DIANA CAROLINA BASTO CACERES",
+      "id_number": "1098130370",
+      "phone": "3209538181",
+      "email": "Caceresd2007@gmal.com",
+      "last_degree": "Licenciado en pedagogía ",
+      "town": "San Andrés - Santander",
+      "workplace": "Secretaria de educación de Santander",
+      "role": "Docente ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "YESID ROLANDO MILLAN",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.8100668,
+        "longitude": -72.8506351,
+        "matched_address": "San Andrés Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8100668,
+      "longitude": -72.8506351,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:03:13.709Z"
+  },
+  "8010e4e9f029ee1efc3ad25cbb2662d9a349d0fc56a0c711138a1a4f4a7e75df": {
+    "person": {
+      "name": "Omaira Peña Maldonado",
+      "id_number": "63397396",
+      "phone": "3106093436",
+      "email": "omix08p@gmail.com",
+      "last_degree": "Magister en educación ",
+      "town": "San Miguel - Santander",
+      "workplace": "Colegio Monseñor Evaristo Blanco",
+      "role": "Docente de aula ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Edgar Blanco",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.575026,
+        "longitude": -72.643856,
+        "matched_address": "Colegio Monseñor Evaristo Blanco, San Miguel Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.575026,
+      "longitude": -72.643856,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:03:21.416Z"
+  },
+  "c19e09ab6b8803efd2122ab642a59ce3814a87ff665ca456288ecc5960ecb8eb": {
+    "person": {
+      "name": "Marly Yulieth Rodríguez Pérez",
+      "id_number": "1098131510",
+      "phone": "3156255499",
+      "email": "marly_1655@hotmail.com",
+      "last_degree": "Licenciatura en educación inicial ",
+      "town": "Carcasi - Santander",
+      "workplace": "Aphb Málaga Nueva",
+      "role": "Agente educativa ",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad privada",
+      "context": "Rural",
+      "boss_name": "Mayerly serrano",
+      "boss_phone": "00",
+      "location": {
+        "latitude": 6.6273516,
+        "longitude": -72.6260967,
+        "matched_address": "APHB Málaga Nueva, Carcasí Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.6273516,
+      "longitude": -72.6260967,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:03:25.621Z"
+  },
+  "a3167f01a836db456e9815c361f7b9ff2b6a21e14fdb979f3f41d65b8269c1a0": {
+    "person": {
+      "name": "LUCINDA ANTOLINEZ MALDONADO",
+      "id_number": "63393293",
+      "phone": "3166289987",
+      "email": "lucymaldonado445@gmail.com",
+      "last_degree": "Especialización",
+      "town": "Enciso - Santander",
+      "workplace": "Secretaría de Educación de Santander",
+      "role": "Docente",
+      "education_level": "Educación inicial, Educación preescolar",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Oskar Miguel Jauregui",
+      "boss_phone": "3012942924",
+      "location": {
+        "latitude": 6.6498446,
+        "longitude": -72.6817355,
+        "matched_address": "Enciso Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.668107,
+      "longitude": -72.699392,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:20.961Z"
+  },
+  "be6b33cb14ff2ccfa56f0047ac14ddc8f924dcc3d31726ff6b8fde7b854ebdb9": {
+    "person": {
+      "name": "Erika Alexandra Rivera Correa",
+      "id_number": "1098151674",
+      "phone": "3202423056",
+      "email": "aleriveracor24@gmail.com",
+      "last_degree": "Magister en educación ",
+      "town": "Málaga - Santander",
+      "workplace": "Escuela Normal Superior Francisco de Paula Santander.",
+      "role": "Docente de Aula ",
+      "education_level": "Educación básica, Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Teresa Moreno Torres",
+      "boss_phone": " 315 3858825",
+      "location": {
+        "latitude": 6.698442,
+        "longitude": -72.735299,
+        "matched_address": "Escuela Normal Superior Francisco de Paula Santander, Málaga Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.698442,
+      "longitude": -72.735299,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:27.217Z"
+  },
+  "de7bdfcc684dfef396fa0319162a18425d5ff33e96bfd3ad8bb98f80dec713ad": {
+    "person": {
+      "name": "Diana Marcela Villamizar Arias",
+      "id_number": "1005302310",
+      "phone": "3168587930",
+      "email": "dianamarcelavillamizararias@gmail.com",
+      "last_degree": "Tecnología en administración",
+      "town": "Málaga - Santander",
+      "workplace": "Unidad para la atención y reparación a las víctimas",
+      "role": "Enlace de víctimas. García Rovira ",
+      "education_level": null,
+      "entity_type": "Entidad pública",
+      "context": "Poblaciones específicas",
+      "boss_name": null,
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.699661,
+        "longitude": -72.7324563,
+        "matched_address": "Málaga, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.699661,
+      "longitude": -72.7324563,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:32.947Z"
+  },
+  "9c0ef17e35f8646e48d3a00e0d118ecd202deb8cca75400c6a557e2cb983c69f": {
+    "person": {
+      "name": "Jessica Fernanda Alarcón Ortiz",
+      "id_number": "1005231527",
+      "phone": "3229116344",
+      "email": "jessica01alarcon@gmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "Málaga - Santander",
+      "workplace": "FUMUNFU ICBF",
+      "role": "Auxiliar Pedagógica ",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Lady Vera",
+      "boss_phone": "311 4726478",
+      "location": {
+        "latitude": 6.699661,
+        "longitude": -72.7324563,
+        "matched_address": "Málaga, Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.699661,
+      "longitude": -72.7324563,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:36.139Z"
+  },
+  "0486a567c345e0db72d932bbf0c8744cd446e79afce2162a11556e1a4ce35a72": {
+    "person": {
+      "name": "Jairo Alberto Villamizar Camargo",
+      "id_number": "5613711",
+      "phone": "3132259081",
+      "email": "jairovilla613@yahoo.es",
+      "last_degree": "Licenciado en Español y Comunicación ",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela Normal Superior Sady Tobón Calle",
+      "role": "Docente de aula",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Álvaro Santos Herrera Flórez",
+      "boss_phone": "3157659012",
+      "location": {
+        "latitude": 6.8343946,
+        "longitude": -72.6973319,
+        "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:52.898Z"
+  },
+  "3c3ea1eca34e6ab79b80072910208479bcbbd226b287bceb66c185fbc08a759e": {
+    "person": {
+      "name": "María Luisa peña cuadros",
+      "id_number": "28068390",
+      "phone": "3214278874",
+      "email": "marialupecuadros@gmail.com",
+      "last_degree": "Especialista en lúdica y recreación ",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela normal superior sady tobon calle",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Mg.Alvaro Santos Herrera Florez",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.8343946,
+        "longitude": -72.6973319,
+        "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:56.146Z"
+  },
+  "63f185fc3228a7b80380e0edcbd1a74649e4927485c90c2a61d9cda7c8bef7ba": {
+    "person": {
+      "name": "Yeimy Yidnady Orduz Rojas",
+      "id_number": "1098131438",
+      "phone": "3175939745",
+      "email": "d.yeimyyidnady.orduzrojas@santander.edu.co",
+      "last_degree": "Mg. En educación. ",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela Normal Superior Sady Tobon Calle",
+      "role": "Docente",
+      "education_level": "Educación media, Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Alvarado Santos Herrera",
+      "boss_phone": "+57 315 7659012",
+      "location": {
+        "latitude": 6.8343946,
+        "longitude": -72.6973319,
+        "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:04:59.121Z"
+  },
+  "7ecb28c80280bc29cdc1db9093683dad8623e2eb493d8df07efe1716a8e357b1": {
+    "person": {
+      "name": "Yarid Marcela Rubiano Bautista",
+      "id_number": "1098131038",
+      "phone": "3125243077",
+      "email": "yaridrubianoenscerrito@gmail.com",
+      "last_degree": "Magister en educación inclusiva e intercultural ",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela Normal Superior Sady Tobón Calle",
+      "role": "Docente ",
+      "education_level": "Educación media, Educación superior",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Alvaro Santos Herrera Flórez ",
+      "boss_phone": "315 7659012",
+      "location": {
+        "latitude": 6.8343946,
+        "longitude": -72.6973319,
+        "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:01.806Z"
+  },
+  "a71b04a508a44022abb24b003f33c174460c9c453f5cba9479b1cbdbf6de2684": {
+    "person": {
+      "name": "Sonia Amparo Lizcano Estupiñán",
+      "id_number": "28068508",
+      "phone": "3208553614",
+      "email": "soamlies@gmail.com",
+      "last_degree": "Especialista en Primera Infancia ",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela Normal Superior Sady Tobón Calle",
+      "role": "Docente ",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Álvaro Santos Herrera Florez",
+      "boss_phone": "315765912",
+      "location": {
+        "latitude": 6.8343946,
+        "longitude": -72.6973319,
+        "matched_address": "Escuela Normal Superior Sady Tobón Calle, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:04.534Z"
+  },
+  "fe706b54d6b23cc84b1125afe0e56cabaeae9c56f178eadf1e6488ddeea40b0f": {
+    "person": {
+      "name": "Milena salinas Antolinez",
+      "id_number": "63397770",
+      "phone": "3142490743",
+      "email": "Mile11132@hotmail.com",
+      "last_degree": "Maestria",
+      "town": "Cerrito - Santander",
+      "workplace": "Institución educativa jurado",
+      "role": "Docente",
+      "education_level": "Educación preescolar, Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luz Mery Palacios",
+      "boss_phone": "3103216814",
+      "location": {
+        "latitude": 6.898985,
+        "longitude": -72.703678,
+        "matched_address": "Institución Educativa Jurado, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.898985,
+      "longitude": -72.703678,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:08.697Z"
+  },
+  "e1358b685428a5a5dcae8d9c400c71c9ffb525056d8153ec8ac0b846deb783b9": {
+    "person": {
+      "name": "Enrique Salinas Antolinez",
+      "id_number": "13929858",
+      "phone": "3115017236",
+      "email": "kikesali12@gmail.com",
+      "last_degree": "Maestria",
+      "town": "Cerrito - Santander",
+      "workplace": "Institución educativa Jurado",
+      "role": "Docente de aula",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luz Mery Palacios Guastar",
+      "boss_phone": "3103216814",
+      "location": {
+        "latitude": 6.898985,
+        "longitude": -72.703678,
+        "matched_address": "Institución Educativa Jurado, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.898985,
+      "longitude": -72.703678,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:11.610Z"
+  },
+  "50b0ffe5a843284b64343dd1a79d536d1f3587af6af6ae8b2abbbba4d244328f": {
+    "person": {
+      "name": "Maria Yamile Guerrero Rojas",
+      "id_number": "1005302705",
+      "phone": "3218632430",
+      "email": "mariayaguero@gmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "Cerrito - Santander",
+      "workplace": "Institución educativa Jurado",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luz Mery Palacios Guastar",
+      "boss_phone": "3103216814",
+      "location": {
+        "latitude": 6.898985,
+        "longitude": -72.703678,
+        "matched_address": "Institución Educativa Jurado, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.898985,
+      "longitude": -72.703678,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:13.476Z"
+  },
+  "134bc4ca719996f8ab681de164820447351e62560b1b70f517e8b5fc3a2c65fd": {
+    "person": {
+      "name": "Nancy Esperanza Cárdenas Cardenas",
+      "id_number": "63396315",
+      "phone": "3214832955",
+      "email": "necic09@gmail.com",
+      "last_degree": "Magister en Tic para le educación ",
+      "town": "Cerrito - Santander",
+      "workplace": "Institución Educativa Jurado",
+      "role": "Docente de Aula",
+      "education_level": "Educación básica, Educación media",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luz Mery Palacios Guastar ",
+      "boss_phone": "3103216814",
+      "location": {
+        "latitude": 6.898985,
+        "longitude": -72.703678,
+        "matched_address": "Institución Educativa Jurado, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.898985,
+      "longitude": -72.703678,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:15.453Z"
+  },
+  "84ce421e0adceec1c1648937b36e4d7dd4402fb277c23546de8dd3b83add6244": {
+    "person": {
+      "name": "Narly Dayana Arias Villamizar",
+      "id_number": "1098131561",
+      "phone": "3127589519",
+      "email": "narlydayana.09@gmail.com",
+      "last_degree": "Normalista Superior ",
+      "town": "Cerrito - Santander",
+      "workplace": "Ser Salud",
+      "role": "Cuidadora ",
+      "education_level": "Cuidadora ",
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "No",
+      "boss_phone": "No",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:20.758Z"
+  },
+  "bc901c38c9c3f1a3c148d4ad83e52e77f5f0b0625d87f8b8065e58b96fbd3928": {
+    "person": {
+      "name": "AZUCENA PEÑA Jaimes",
+      "id_number": "63394654",
+      "phone": "3204807295",
+      "email": "azpeja25@yahoo.es",
+      "last_degree": "Licenciatura",
+      "town": "Cerrito - Santander",
+      "workplace": "Santander",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "Luz Mery Palacios",
+      "boss_phone": "3103216814",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:24.776Z"
+  },
+  "e1db077beb1f6e9d8435eaeb853797ce31663096fc585fe9f4def5de5e404e31": {
+    "person": {
+      "name": "Ludy Amparo Lizcano Carvajal",
+      "id_number": "1098130416",
+      "phone": "3204279912",
+      "email": "lusofi21@gmail.com",
+      "last_degree": "Normalista Superior",
+      "town": "Cerrito - Santander",
+      "workplace": "CARVALAC",
+      "role": "Oficios varios",
+      "education_level": null,
+      "entity_type": "Entidad privada",
+      "context": "Urbano",
+      "boss_name": "Gloria Patricia Patiño Castañeda",
+      "boss_phone": "3115848673",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "CARVALAC, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:05:27.751Z"
+  },
+  "57454da8856df8a0bb98d69e3241cbdd3d1b1de2f4d27461221d2931b9a3a5aa": {
+    "person": {
+      "name": "Martha Lucia Delgado  Manrique",
+      "id_number": "1098130252",
+      "phone": "3172802275",
+      "email": "julyfa2023@gmail.com",
+      "last_degree": "Normalista Superior con énfasis en educación física recreación y deportes ",
+      "town": "Cerrito - Santander",
+      "workplace": "Normal superior Sady Tobón calle",
+      "role": "Docente básica primaria ",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Alvaro Santos ",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8343946,
+      "longitude": -72.6973319,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:06:39.760Z"
+  },
+  "c8d3517e95626dac42df78371609e97339a5458bbfd892df1b373f172ce07808": {
+    "person": {
+      "name": "MELBA ROCIO CARVAJAL CARVAJAL",
+      "id_number": "1098131420",
+      "phone": "3192086212",
+      "email": "rociorayitos25@gmail.com",
+      "last_degree": "NORMALISTA SUPERIOR",
+      "town": "Cerrito - Santander",
+      "workplace": "FUNDACION MUJERES DE NUESTRO FUTURO",
+      "role": "AGENTE EDUCATIVA",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad pública",
+      "context": "Rural",
+      "boss_name": "LADY STEFANNY VERA ",
+      "boss_phone": "3114726478",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:06:54.681Z"
+  },
+  "7292c556a39c3d6913a6d184cc4b35da27e1135e1c12d5ce7d420ef114943461": {
+    "person": {
+      "name": "Dolly Yabed Cuafros Villamizar",
+      "id_number": "63396858",
+      "phone": "3123688944",
+      "email": "dollycdrz@gmail.com",
+      "last_degree": "Especializacion.",
+      "town": "Cerrito - Santander",
+      "workplace": "Fundación Mujeres de Nuestro Futuro \"FUMUNFU.",
+      "role": "Agente Educativa",
+      "education_level": "Educación inicial",
+      "entity_type": "Entidad privada",
+      "context": "Rural",
+      "boss_name": "Lady Stefany Vera Cruz.",
+      "boss_phone": "311 4726478",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:06:57.885Z"
+  },
+  "0d18f541769933086f917a4371eda475d41e155783c96e9ff47e38355f9db08f": {
+    "person": {
+      "name": "EDGAR YESID VARGAS LIZCANO",
+      "id_number": "13930139",
+      "phone": "3144570631",
+      "email": "edgaryvargasl@hotmail.com",
+      "last_degree": "NORMALISTA SUPERIOR",
+      "town": "Cerrito - Santander",
+      "workplace": "Escuela de formación deportiva GACELAS ERYEVACO",
+      "role": "Independiente. ",
+      "education_level": null,
+      "entity_type": "Entidad privada",
+      "context": "Urbano, Rural",
+      "boss_name": "N/A",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:07:00.552Z"
+  },
+  "2f6991905ac8c9318dc3f406518e7ae44bb60ab0f5487b6494a6210336103c37": {
+    "person": {
+      "name": "Esmith Magaly Sánchez Rubiano",
+      "id_number": "1098131089",
+      "phone": "3238920050",
+      "email": "sanchezesmithmagaly@gmail.com",
+      "last_degree": "Cuidado al adulto mayor ",
+      "town": "Cerrito - Santander",
+      "workplace": "Ser salud",
+      "role": "Cuidadora de adulto mayor ",
+      "education_level": "Salud ",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Leidy santamaría ",
+      "boss_phone": null,
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:07:03.296Z"
+  },
+  "b34729150b0445c833108f8644ba1f42694fe9af49d53296979d292a7fc4a07f": {
+    "person": {
+      "name": "Néstor Silva campos",
+      "id_number": "13930152",
+      "phone": "3123049262",
+      "email": "silvacamposnestor23@gmail.com",
+      "last_degree": "Normalista superior con énfasis en educación física recreación y deportes",
+      "town": "Cerrito - Santander",
+      "workplace": "En el momento no me desempeño como docente",
+      "role": "Comerciante",
+      "education_level": "Educación superior",
+      "entity_type": "Independiente",
+      "context": "Urbano",
+      "boss_name": "No",
+      "boss_phone": "No",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:07:06.331Z"
+  },
+  "6f7530f91bc57d0ee11dee51d33f5ae8f9d892deb75e7ff3ce18c4d31a608a58": {
+    "person": {
+      "name": "Noralba Calderón Flórez",
+      "id_number": "63539832",
+      "phone": "3213180230",
+      "email": "calderonfn34@gmail.com",
+      "last_degree": "Magister",
+      "town": "Cerrito - Santander",
+      "workplace": "Sed Santander",
+      "role": "Docente",
+      "education_level": "Educación básica",
+      "entity_type": "Entidad pública",
+      "context": "Urbano",
+      "boss_name": "Mg. Alvaro Santos Herrera Flórez ",
+      "boss_phone": "3157659012",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:07:10.164Z"
+  },
+  "e55b3d9ff10fe01184c983fb37cac2d2158a669bd86832b7b383cf87187e8813": {
+    "person": {
+      "name": "Yesid Alonso Rubiano López",
+      "id_number": "13930009",
+      "phone": "3115605203",
+      "email": "yesidrubiano457@gmail.com",
+      "last_degree": "Licenciado en Educación Básica con Énfasis en Educación Física Recreación y Deportes ",
+      "town": "Cerrito - Santander",
+      "workplace": "Centro Vida. Rayos de Esperanza.",
+      "role": "Entrenador y Activador Físico.",
+      "education_level": "Educación superior",
+      "entity_type": null,
+      "context": "Urbano",
+      "boss_name": "Johanna Viviana Cárdenas Duarte ",
+      "boss_phone": "3161628788",
+      "location": {
+        "latitude": 6.8435992,
+        "longitude": -72.6939627,
+        "matched_address": "Centro Vida Rayos de Esperanza, Cerrito Santander, Colombia"
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 6.8435992,
+      "longitude": -72.6939627,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:07:13.540Z"
+  },
+  "f8867c0fa271a9aa471bad95d509037152b9a20b974f87438b2854625acca56f": {
+    "person": {
+      "name": "Laura caterine Florez",
+      "id_number": "1005302204",
+      "phone": "3228903112",
+      "email": "lauraflorez25082002@gmail.com",
+      "last_degree": "Normalistas superior ",
+      "town": "Bogotá DC",
+      "workplace": "Supermercado el Dádiva",
+      "role": "Administrador ",
+      "education_level": null,
+      "entity_type": null,
+      "context": null,
+      "boss_name": null,
+      "boss_phone": null,
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "matched_address": null
+      },
+      "verified": false
+    },
+    "location": {
+      "latitude": 4.598102,
+      "longitude": -74.076071,
+      "matched_address": "Manually entered coordinates"
+    },
+    "verified_at": "2026-09-02T17:08:23.253Z"
+  }
+}

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Leaflet Map</title>    
+    <title>Mapa Interactivo ENSSTC</title>
     <!-- Leaflet CSS -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />   
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
@@ -15,8 +15,42 @@
 </head>
 
 <body>
-    <!-- Map container -->
-    <div id="map"></div>
+    <main class="page-shell">
+        <header class="project-hud">
+            <div class="hud-heading">
+                <p class="eyebrow">ENSSTC · Comunidad y egresados</p>
+                <h1>Mapa Interactivo</h1>
+                <p class="project-description">
+                    Explora dónde viven y trabajan los miembros de la comunidad de la Escuela Normal Superior
+                    “Sady Tobón Calle”. Cada punto ayuda a construir una visión colectiva de nuestros caminos.
+                </p>
+            </div>
+            <div class="hud-details" aria-label="Información del proyecto">
+                <div class="hud-stat">
+                    <span class="hud-stat-label">Proyecto</span>
+                    <strong>Red ENSSTC</strong>
+                </div>
+                <div class="hud-stat">
+                    <span class="hud-stat-label">Participación</span>
+                    <strong>Comparte tu ubicación</strong>
+                </div>
+            </div>
+        </header>
+
+        <section class="map-workspace" aria-label="Mapa de ubicaciones ENSSTC">
+            <div class="workspace-bar">
+                <div>
+                    <span class="workspace-kicker">Vista general</span>
+                    <h2>Ubicaciones de la comunidad</h2>
+                </div>
+                <div class="map-legend" aria-label="Leyenda del mapa">
+                    <span><i class="legend-dot legend-dot-blue"></i>Punto pendiente</span>
+                    <span><i class="legend-dot legend-dot-green"></i>Punto verificado</span>
+                </div>
+            </div>
+            <div id="map"></div>
+        </section>
+    </main>
     <!-- Leaflet JavaScript -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>    
     <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>

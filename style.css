@@ -5,15 +5,165 @@ body {
 
 body {
     margin: 0;
-    padding: 0;
-    background: #eef3f5;
+    padding: 28px;
+    color: #17353b;
+    background:
+        radial-gradient(circle at 8% 0%, rgba(217, 238, 227, 0.8), transparent 32%),
+        linear-gradient(135deg, #f4f7f3 0%, #e8f0f1 100%);
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.page-shell {
+    width: min(1440px, 100%);
+    margin: 0 auto;
+}
+
+.project-hud {
+    display: flex;
+    justify-content: space-between;
+    gap: 36px;
+    margin: 0 auto 22px;
+    padding: 4px 8px;
+}
+
+.hud-heading {
+    max-width: 760px;
+}
+
+.eyebrow,
+.workspace-kicker,
+.hud-stat-label {
+    margin: 0 0 8px;
+    color: #26747a;
     font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #123f46;
+    font-size: 56px;
+    line-height: 0.98;
+    font-weight: 500;
+}
+
+.project-description {
+    max-width: 680px;
+    margin-bottom: 0;
+    color: #46646a;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.hud-details {
+    display: flex;
+    align-self: end;
+    gap: 26px;
+    min-width: 290px;
+    padding-bottom: 5px;
+}
+
+.hud-stat {
+    border-left: 2px solid #7db4a1;
+    padding-left: 12px;
+}
+
+.hud-stat-label {
+    margin-bottom: 5px;
+    color: #6a8589;
+    letter-spacing: 0.8px;
+}
+
+.hud-stat strong {
+    display: block;
+    max-width: 125px;
+    color: #234f56;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.map-workspace {
+    overflow: hidden;
+    border: 1px solid #b6cbca;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.74);
+    box-shadow: 0 18px 45px rgba(39, 78, 80, 0.12);
+}
+
+.workspace-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 65px;
+    padding: 12px 20px;
+    border-bottom: 1px solid #cfdddd;
+    background: rgba(250, 252, 249, 0.88);
+}
+
+.workspace-kicker {
+    display: block;
+    margin-bottom: 3px;
+    color: #739095;
+    font-size: 10px;
+}
+
+h2 {
+    margin-bottom: 0;
+    color: #173f46;
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 14px;
+    color: #587176;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.map-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.legend-dot-blue {
+    background: #2776c5;
+}
+
+.legend-dot-green {
+    background: #1e9b61;
 }
 
 #map {
     width: 100%;
-    height: min(82vh, 760px);
-    min-height: 420px;
+    height: min(72vh, 760px);
+    min-height: 500px;
 }
 
 .map-status {
@@ -26,10 +176,225 @@ body {
     line-height: 1.35;
 }
 
+.admin-control {
+    font-size: 13px;
+}
+
+.admin-toggle {
+    border: 1px solid #15515c;
+    border-radius: 4px;
+    padding: 7px 10px;
+    color: white;
+    background: #1d6470;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.admin-panel {
+    width: 220px;
+    margin-bottom: 6px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+.admin-panel[hidden] {
+    display: none;
+}
+
+.admin-login-row {
+    display: flex;
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.admin-password {
+    width: 105px;
+    border: 1px solid #b8c2c7;
+    padding: 5px;
+}
+
+.admin-login,
+.verify-location {
+    border: 0;
+    padding: 6px 9px;
+    color: white;
+    background: #1d6470;
+    cursor: pointer;
+}
+
+.coordinate-editor {
+    display: grid;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.coordinate-editor label {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    align-items: center;
+    gap: 5px;
+}
+
+.coordinate-editor input {
+    width: 115px;
+    box-sizing: border-box;
+    padding: 4px;
+    border: 1px solid #b8c2c7;
+}
+
+.coordinate-help,
+.coordinate-error {
+    display: block;
+    max-width: 250px;
+}
+
+.coordinate-error {
+    color: #a33b31;
+}
+
+.admin-message {
+    display: block;
+    margin-top: 5px;
+    color: #42616a;
+}
+
+.submission-control {
+    font-size: 13px;
+}
+
+.submission-toggle,
+.submit-point,
+.pick-location {
+    border: 1px solid #15515c;
+    border-radius: 4px;
+    padding: 7px 10px;
+    color: white;
+    background: #1d6470;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.submission-panel {
+    width: min(300px, calc(100vw - 45px));
+    max-height: min(70vh, 590px);
+    overflow-y: auto;
+    margin-bottom: 6px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+
+.submission-panel[hidden] {
+    display: none;
+}
+
+.submission-instructions {
+    margin: 6px 0 8px;
+    color: #42616a;
+}
+
+.submission-fields {
+    display: grid;
+    gap: 6px;
+}
+
+.submission-fields label {
+    display: grid;
+    gap: 2px;
+}
+
+.submission-fields input,
+.submission-fields select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #b8c2c7;
+}
+
+.pick-location,
+.submit-point {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.submission-message {
+    display: block;
+    margin-top: 6px;
+    color: #42616a;
+}
+
+.pending-label {
+    color: #a06a18;
+}
+
+.teacher-marker {
+    background: transparent;
+    border: 0;
+}
+
+.teacher-marker span {
+    display: block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+.teacher-marker.is-unverified span {
+    background: #2776c5;
+}
+
+.teacher-marker.is-verified span {
+    background: #1e9b61;
+}
+
+.verified-label {
+    color: #1e7b50;
+}
+
 @media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    .project-hud {
+        display: block;
+        margin-bottom: 15px;
+        padding: 2px 3px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .project-description {
+        font-size: 14px;
+    }
+
+    .hud-details {
+        gap: 18px;
+        margin-top: 18px;
+    }
+
+    .workspace-bar {
+        display: block;
+        padding: 13px 15px;
+    }
+
+    .map-legend {
+        justify-content: flex-start;
+        margin-top: 10px;
+    }
+
     #map {
-        height: 78svh;
-        min-height: 360px;
+        height: 70svh;
+        min-height: 390px;
     }
 
     .map-status {
