@@ -249,14 +249,15 @@ document.addEventListener('DOMContentLoaded', function () {
   function popupContent(teacher) {
     const latitude = Number(teacher.location?.latitude);
     const longitude = Number(teacher.location?.longitude);
+    const matchedAddress = teacher.location?.matched_address;
+    const showMatchedAddress = matchedAddress && matchedAddress !== 'Manually entered coordinates';
     return `
       <strong>${escapeHtml(teacher.name)}</strong><br>
       <strong>Workplace:</strong> ${escapeHtml(teacher.workplace)}<br>
       <strong>Town:</strong> ${escapeHtml(teacher.town)}<br>
       <strong>Role:</strong> ${escapeHtml(teacher.role)}<br>
-      <small>${escapeHtml(teacher.location?.matched_address)}</small>
+      ${showMatchedAddress ? `<small>${escapeHtml(matchedAddress)}</small>` : ''}
       ${teacher.verified ? '<br><strong class="verified-label">Verified</strong>' : ''}
-      ${teacher.pending ? '<br><strong class="pending-label">Pending admin verification</strong>' : ''}
       ${adminSession && !teacher.verified ? `
         <div class="coordinate-editor">
           <label>Latitude <input class="coordinate-latitude" type="number" step="any" min="-90" max="90" value="${latitude}"></label>
